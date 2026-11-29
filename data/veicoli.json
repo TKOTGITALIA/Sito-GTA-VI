@@ -1,0 +1,415 @@
+{
+  "items": [
+    {
+      "name": { "it": "Declasse Akane", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Übermacht Apoc", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Dinka Blista '85", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Übermacht Cypher", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Annis Elegy '90", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Karin Futo '85", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Vapid Hustler '32", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Willard Lasso '90", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Ascot Paragon", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Maibatsu Penumbra", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Maibatsu Penumbra FF '97", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Benefactor Schutzen", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Emperor Vectre", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Buckingham Windsor Drop", "en": "" },
+      "category": "Auto",
+      "subcategory": "Coupé",
+      "description": { "it": "", "en": "" }
+    },
+
+
+
+    {
+      "name": { "it": "Albany Buccaneer '65", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Declasse Tulip '72", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Dundreary Chino '65", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Vapid Dominator", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Vapid Dominator ASP", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Vapid Dominator GT", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Vapid Dominator '65", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Vapid Ganado '70", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Bravado Gauntlet Hellfire", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Albany Manana '75", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Imponte Phoenix '77", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Classique Stallion '68", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Declasse Tulip M-100 '78", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Vapid Stanier '55", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Muscle",
+      "description": { "it": "", "en": "" }
+    },
+
+
+
+    {
+      "name": { "it": "BF Bandito '77", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Fuoristrada",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Fuoristrada",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Mer-Can Blast", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Fuoristrada",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Fuoristrada",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Fuoristrada",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Mer-Can Outlaw", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Fuoristrada",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Fuoristrada",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "HVY Wastelander", "en": "" },
+      "category": "Auto",
+      "subcategory": "Veicoli Fuoristrada",
+      "description": { "it": "", "en": "" }
+    },
+
+
+
+    {
+      "name": { "it": "Bravado Bison", "en": "" },
+      "category": "Auto",
+      "subcategory": "Pick-Up",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Bravado Bison 1800", "en": "" },
+      "category": "Auto",
+      "subcategory": "Pick-Up",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Bravado Bison 3800", "en": "" },
+      "category": "Auto",
+      "subcategory": "Pick-Up",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Bravado Bison 900 '95", "en": "" },
+      "category": "Auto",
+      "subcategory": "Pick-Up",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Vapid Caracra 4X4", "en": "" },
+      "category": "Auto",
+      "subcategory": "Pick-Up",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Karin Contender", "en": "" },
+      "category": "Auto",
+      "subcategory": "Pick-Up",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Vapid Montagne Pickup", "en": "" },
+      "category": "Auto",
+      "subcategory": "Pick-Up",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Declasse Rancher '96", "en": "" },
+      "category": "Auto",
+      "subcategory": "Pick-Up",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Karin Rebel '84", "en": "" },
+      "category": "Auto",
+      "subcategory": "Pick-Up",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Vapid Reclaimer", "en": "" },
+      "category": "Auto",
+      "subcategory": "Pick-Up",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Vapid Reclaimer '70", "en": "" },
+      "category": "Auto",
+      "subcategory": "Pick-Up",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Vapid Riata", "en": "" },
+      "category": "Auto",
+      "subcategory": "Pick-Up",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Auto",
+      "subcategory": "Pick-Up",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Vapid Sandking XT", "en": "" },
+      "category": "Auto",
+      "subcategory": "Pick-Up",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Declasse Walton '81", "en": "" },
+      "category": "Auto",
+      "subcategory": "Pick-Up",
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Declasse Yosemite 1500", "en": "" },
+      "category": "Auto",
+      "subcategory": "Pick-Up",
+      "description": { "it": "", "en": "" }
+    }
+  ]
+}

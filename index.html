@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTA VI - Progressi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="menu-screen" class="menu-screen">
+        <div id="cards-carousel" class="cards-carousel"></div>
+        <div class="menu-bottom-bar">
+            <div id="menu-counter" class="menu-counter">1 / 11</div>
+            <div class="menu-nav-arrows">
+                <button type="button" id="nav-prev-btn" class="nav-arrow-btn" aria-label="Sezione precedente">◀</button>
+                <button type="button" id="nav-next-btn" class="nav-arrow-btn" aria-label="Sezione successiva">▶</button>
+            </div>
+        </div>
+
+    <div id="detail-screen" class="detail-screen hidden">
+        <header class="detail-header">
+            <button id="back-to-menu-btn" class="back-btn">← Menu Progressi</button>
+            <h1 id="current-category-title">Categoria</h1>
+            <div class="controls">
+                <select id="lang-selector" title="Lingua">
+                    <option value="it" selected>🇮🇹 Italiano</option>
+                    <option value="en" disabled>🇬🇧 English (Soon)</option>
+                </select>
+                <button id="reset-btn" title="Azzera tutti i progressi">Reset</button>
+            </div>
+        </header>
+
+        <main class="detail-main">
+            <div class="category-header">
+                <div class="progress-wrapper">
+                    <span id="progress-text">0 / 0 (0%)</span>
+                    <div class="progress-bar-bg">
+                        <div id="progress-bar-fill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="content-area"></div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

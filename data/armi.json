@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "wep_pistol_9mm",
+      "name": { "it": "Pistola 9mm", "en": "9mm Pistol" },
+      "description": { "it": "Arma standard", "en": "Standard sidearm" }
+    },
+    {
+      "id": "wep_carbine_rifle",
+      "name": { "it": "Fucile Carabina", "en": "Carbine Rifle" },
+      "description": { "it": "Fucile d'assalto", "en": "Assault Rifle" }
+    }
+  ]
+}

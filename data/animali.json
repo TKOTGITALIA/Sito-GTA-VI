@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "ani_alligator",
+      "name": { "it": "Alligatore di Leonida", "en": "Leonida Alligator" },
+      "description": { "it": "Zone paludose", "en": "Swamp areas" }
+    },
+    {
+      "id": "ani_flamingo",
+      "name": { "it": "Fenicottero Rosa", "en": "Pink Flamingo" },
+      "description": { "it": "Coste e lagune", "en": "Coasts and lagoons" }
+    }
+  ]
+}

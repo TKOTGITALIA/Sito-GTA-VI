@@ -1,0 +1,9 @@
+{
+  "items": [
+    {
+      "id": "esempio_1",
+      "name": { "it": "Primo elemento", "en": "First item" },
+      "description": { "it": "Dettaglio o posizione", "en": "Detail or location" }
+    }
+  ]
+}
