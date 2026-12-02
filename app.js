@@ -12,6 +12,10 @@ const CATEGORIES = [
     { id: 'riassunto', file: 'riassunto.json', label: { it: 'RIASSUNTO DELLA STORIA', en: 'STORY SUMMARY' }, image: 'img/riassunto.jpg' }
 ];
 
+const DEFAULT_VEHICLE_IMAGE = 'img/veh_placeholder.jpg';
+const ICON_ULTIMATE_EDITION = 'img/icon_ultimate_edition.png';
+const ICON_VINTAGE_VICE_CITY = 'img/icon_vintage_vice_city.png';
+
 const VEHICLE_STRUCTURE = {
     "Auto": [
         "Coupé",
@@ -314,9 +318,76 @@ function getItemId(categoryId, item) {
 }
 
 function getVehicleImagePath(item) {
-    if (item && item.image) return item.image;
+    if (item && typeof item.image === 'string' && item.image.trim() !== '') {
+        return item.image.trim();
+    }
     const id = getItemId('veicoli', item);
-    return `img/${id}.jpg`;
+    return id ? `img/${id}.jpg` : DEFAULT_VEHICLE_IMAGE;
+}
+
+function applyVehicleCardImage(card, imagePath) {
+    const probe = new Image();
+    probe.onload = () => {
+        card.style.backgroundImage = `url('${imagePath}')`;
+    };
+    probe.onerror = () => {
+        card.style.backgroundImage = `url('${DEFAULT_VEHICLE_IMAGE}')`;
+    };
+    probe.src = imagePath;
+}
+
+function hasUltimateEdition(item) {
+    return Boolean(item && (item['ultimate edition'] === true || item.ultimate_edition === true));
+}
+
+function hasVintageViceCity(item) {
+    return Boolean(item && (item['vintage vice city'] === true || item.vintage_vice_city === true));
+}
+
+function renderVehicleEditionBadges(container, item, noteEl) {
+    container.innerHTML = '';
+    if (!item) return;
+
+    const editions = [];
+    if (hasUltimateEdition(item)) {
+        editions.push({
+            src: ICON_ULTIMATE_EDITION,
+            alt: 'Ultimate Edition',
+            tooltip: currentLang === 'it'
+                ? 'Veicolo esclusivo alla Ultimate Edition.'
+                : 'Exclusive to the Ultimate Edition.'
+        });
+    }
+    if (hasVintageViceCity(item)) {
+        editions.push({
+            src: ICON_VINTAGE_VICE_CITY,
+            alt: 'Pacchetto Vintage Vice City',
+            tooltip: currentLang === 'it'
+                ? 'Veicolo esclusivo al Pacchetto Vintage Vice City.'
+                : 'Exclusive to the Vintage Vice City Pack.'
+        });
+    }
+
+    editions.forEach(ed => {
+        const img = document.createElement('img');
+        img.src = ed.src;
+        img.alt = ed.alt;
+        img.tabIndex = 0;
+        img.className = 'veh-edition-badge';
+        img.addEventListener('mouseenter', () => {
+            if (noteEl) noteEl.textContent = ed.tooltip;
+        });
+        img.addEventListener('mouseleave', () => {
+            if (noteEl) noteEl.textContent = '';
+        });
+        img.addEventListener('focus', () => {
+            if (noteEl) noteEl.textContent = ed.tooltip;
+        });
+        img.addEventListener('blur', () => {
+            if (noteEl) noteEl.textContent = '';
+        });
+        container.appendChild(img);
+    });
 }
 
 function translateVehicleCategory(itCategory, lang = currentLang) {
@@ -393,7 +464,35 @@ function renderVehicles(categoryId, items) {
 
     if (activeVehicleTab === "Auto" && activeVehicleSubFilter) {
         tabsBar.classList.add('hidden');
-        renderVehicleSubcategoryDetail(categoryId, items, activeVehicleSubFilter);
+        const subItems = items.filter(
+            i => i.category === "Auto" && i.subcategory === activeVehicleSubFilter
+        );
+        renderVehicleSubcategoryDetail(categoryId, items, subItems, {
+            parentLabel: translateVehicleCategory("Auto").toUpperCase(),
+            titleLabel: translateVehicleSubcategory(activeVehicleSubFilter).toUpperCase(),
+            defaultClass: translateVehicleSubcategory(activeVehicleSubFilter).toUpperCase(),
+            onBack: () => {
+                activeVehicleSubFilter = null;
+                renderVehicles(categoryId, items);
+            }
+        });
+        return;
+    }
+
+    if (activeVehicleTab === "Motocicli, quad e bici") {
+        tabsBar.classList.add('hidden');
+        const motoItems = items.filter(i => i.category === "Motocicli, quad e bici");
+        renderVehicleSubcategoryDetail(categoryId, items, motoItems, {
+            parentLabel: translateVehicleCategory("VEICOLI").toUpperCase(),
+            titleLabel: translateVehicleCategory("Motocicli, quad e bici").toUpperCase(),
+            defaultClass: translateVehicleCategory("Motocicli, quad e bici").toUpperCase(),
+            onBack: () => {
+                activeVehicleTab = "Auto";
+                activeVehicleSubIndex = 0;
+                activeVehicleSubFilter = null;
+                renderVehicles(categoryId, items);
+            }
+        });
         return;
     }
 
@@ -403,11 +502,7 @@ function renderVehicles(categoryId, items) {
     updateCategoryStats(categoryId, tabItems);
 }
 
-function renderVehicleSubcategoryDetail(categoryId, allItems, subKey) {
-    const subItems = allItems.filter(
-        i => i.category === "Auto" && i.subcategory === subKey
-    );
-
+function renderVehicleSubcategoryDetail(categoryId, allItems, subItems, config) {
     const wrapper = document.createElement('div');
     wrapper.className = 'veh-detail-layout';
 
@@ -416,12 +511,9 @@ function renderVehicleSubcategoryDetail(categoryId, allItems, subKey) {
 
     const breadcrumb = document.createElement('div');
     breadcrumb.className = 'veh-breadcrumb';
-    breadcrumb.innerHTML = `<span class="veh-bc-cat">${translateVehicleCategory("Auto").toUpperCase()}</span><span class="veh-bc-sep">/</span><span class="veh-bc-sub">${translateVehicleSubcategory(subKey).toUpperCase()}</span>`;
-    breadcrumb.title = currentLang === 'it' ? 'Torna alle sottocategorie Auto' : 'Back to Cars subcategories';
-    breadcrumb.addEventListener('click', () => {
-        activeVehicleSubFilter = null;
-        renderVehicles(categoryId, allItems);
-    });
+    breadcrumb.innerHTML = `<span class="veh-bc-cat">${config.parentLabel}</span><span class="veh-bc-sep">/</span><span class="veh-bc-sub">${config.titleLabel}</span>`;
+    breadcrumb.title = currentLang === 'it' ? 'Indietro' : 'Back';
+    breadcrumb.addEventListener('click', config.onBack);
 
     const scrollWrap = document.createElement('div');
     scrollWrap.className = 'veh-grid-scroll-wrap';
@@ -445,8 +537,17 @@ function renderVehicleSubcategoryDetail(categoryId, allItems, subKey) {
     const topInfo = document.createElement('div');
     topInfo.className = 'veh-info-top';
 
+    const titleRow = document.createElement('div');
+    titleRow.className = 'veh-info-title-row';
+
     const vehTitle = document.createElement('h2');
     vehTitle.className = 'veh-info-title';
+
+    const vehBadges = document.createElement('div');
+    vehBadges.className = 'veh-edition-badges';
+
+    titleRow.appendChild(vehTitle);
+    titleRow.appendChild(vehBadges);
 
     const vehLine = document.createElement('div');
     vehLine.className = 'veh-info-line';
@@ -454,9 +555,13 @@ function renderVehicleSubcategoryDetail(categoryId, allItems, subKey) {
     const vehDesc = document.createElement('p');
     vehDesc.className = 'veh-info-desc';
 
-    topInfo.appendChild(vehTitle);
+    const editionNote = document.createElement('p');
+    editionNote.className = 'veh-edition-note';
+
+    topInfo.appendChild(titleRow);
     topInfo.appendChild(vehLine);
     topInfo.appendChild(vehDesc);
+    topInfo.appendChild(editionNote);
 
     const bottomSpecs = document.createElement('div');
     bottomSpecs.className = 'veh-specs-list';
@@ -513,9 +618,17 @@ function renderVehicleSubcategoryDetail(categoryId, allItems, subKey) {
         thumb.style.transform = `translateY(${topPx}px)`;
     }
 
+    function isVehicleLocked(item) {
+        if (!item || item.locked) return true;
+        const n = item.name?.[currentLang] || item.name?.it || '';
+        return !n.trim();
+    }
+
     function selectVehicleAt(idx, shouldScroll = false) {
         if (!subItems.length) {
             vehTitle.textContent = '—';
+            vehBadges.innerHTML = '';
+            editionNote.textContent = '';
             vehDesc.textContent = '';
             classSpec.val.textContent = '—';
             periodSpec.val.textContent = '—';
@@ -527,36 +640,53 @@ function renderVehicleSubcategoryDetail(categoryId, allItems, subKey) {
 
         selectedIdx = Math.max(0, Math.min(idx, subItems.length - 1));
         const item = subItems[selectedIdx];
+        const locked = isVehicleLocked(item);
         const itemId = getItemId(categoryId, item);
-        const isChecked = !!savedProgress[categoryId]?.[itemId];
+        const isChecked = !locked && !!savedProgress[categoryId]?.[itemId];
 
         const cards = grid.querySelectorAll('.veh-thumb-card');
         cards.forEach((c, i) => {
             c.classList.toggle('active', i === selectedIdx);
+            const cLocked = isVehicleLocked(subItems[i]);
             const cId = getItemId(categoryId, subItems[i]);
-            c.classList.toggle('completed', !!savedProgress[categoryId]?.[cId]);
+            c.classList.toggle('completed', !cLocked && !!savedProgress[categoryId]?.[cId]);
         });
 
-        vehTitle.textContent = (item.name?.[currentLang] || item.name?.it || '').toUpperCase();
-        vehDesc.textContent = item.description?.[currentLang] || item.description?.it || '';
+        editionNote.textContent = '';
 
-        const clsVal = typeof item.class === 'object'
-            ? (item.class?.[currentLang] || item.class?.it)
-            : (item.class || translateVehicleSubcategory(subKey).toUpperCase());
-        const perVal = typeof item.period === 'object'
-            ? (item.period?.[currentLang] || item.period?.it)
-            : (item.period || '—');
-        const shpVal = typeof item.workshop === 'object'
-            ? (item.workshop?.[currentLang] || item.workshop?.it)
-            : (item.workshop || '—');
+        if (locked) {
+            vehTitle.textContent = currentLang === 'it' ? 'ELEMENTO NON SCOPERTO' : 'UNDISCOVERED ITEM';
+            vehBadges.innerHTML = '';
+            vehDesc.textContent = currentLang === 'it'
+                ? 'Scopri questo elemento per ottenere più dettagli.'
+                : 'Discover this item to view more details.';
+            classSpec.val.textContent = '—';
+            periodSpec.val.textContent = '—';
+            shopSpec.val.textContent = '—';
+            discStatus.textContent = currentLang === 'it' ? 'NO' : 'NO';
+        } else {
+            vehTitle.textContent = (item.name?.[currentLang] || item.name?.it || '').toUpperCase();
+            renderVehicleEditionBadges(vehBadges, item, editionNote);
+            vehDesc.textContent = item.description?.[currentLang] || item.description?.it || '';
 
-        classSpec.val.textContent = (clsVal || '—').toUpperCase();
-        periodSpec.val.textContent = (perVal || '—').toUpperCase();
-        shopSpec.val.textContent = (shpVal || '—').toUpperCase();
+            const clsVal = typeof item.class === 'object'
+                ? (item.class?.[currentLang] || item.class?.it)
+                : (item.class || config.defaultClass);
+            const perVal = typeof item.period === 'object'
+                ? (item.period?.[currentLang] || item.period?.it)
+                : (item.period || '—');
+            const shpVal = typeof item.workshop === 'object'
+                ? (item.workshop?.[currentLang] || item.workshop?.it)
+                : (item.workshop || '—');
 
-        discStatus.textContent = isChecked
-            ? (currentLang === 'it' ? 'SÌ' : 'YES')
-            : (currentLang === 'it' ? 'NO' : 'NO');
+            classSpec.val.textContent = (clsVal || '—').toUpperCase();
+            periodSpec.val.textContent = (perVal || '—').toUpperCase();
+            shopSpec.val.textContent = (shpVal || '—').toUpperCase();
+
+            discStatus.textContent = isChecked
+                ? (currentLang === 'it' ? 'SÌ' : 'YES')
+                : (currentLang === 'it' ? 'NO' : 'NO');
+        }
 
         counterEl.textContent = `${selectedIdx + 1} / ${subItems.length}`;
 
@@ -568,6 +698,7 @@ function renderVehicleSubcategoryDetail(categoryId, allItems, subKey) {
     function toggleCurrentVehicle() {
         if (!subItems.length) return;
         const item = subItems[selectedIdx];
+        if (isVehicleLocked(item)) return;
         const itemId = getItemId(categoryId, item);
         savedProgress[categoryId][itemId] = !savedProgress[categoryId][itemId];
         localStorage.setItem('gta6_progress', JSON.stringify(savedProgress));
@@ -580,9 +711,15 @@ function renderVehicleSubcategoryDetail(categoryId, allItems, subKey) {
     subItems.forEach((item, idx) => {
         const card = document.createElement('button');
         card.type = 'button';
-        const isChecked = !!savedProgress[categoryId]?.[getItemId(categoryId, item)];
-        card.className = `veh-thumb-card ${idx === selectedIdx ? 'active' : ''} ${isChecked ? 'completed' : ''}`;
-        card.style.backgroundImage = `url('${getVehicleImagePath(item)}')`;
+        const locked = isVehicleLocked(item);
+        const isChecked = !locked && !!savedProgress[categoryId]?.[getItemId(categoryId, item)];
+        card.className = `veh-thumb-card ${idx === selectedIdx ? 'active' : ''} ${isChecked ? 'completed' : ''} ${locked ? 'locked' : ''}`;
+
+        if (locked) {
+            card.innerHTML = `<span class="veh-lock-icon" aria-hidden="true">🔒</span>`;
+        } else {
+            applyVehicleCardImage(card, getVehicleImagePath(item));
+        }
 
         card.addEventListener('mouseenter', () => selectVehicleAt(idx, false));
         card.addEventListener('click', () => {

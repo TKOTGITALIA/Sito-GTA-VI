@@ -756,6 +756,27 @@ button:hover {
     background: rgba(255, 255, 255, 0.08);
 }
 
+.veh-info-title-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.veh-edition-badges {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.veh-edition-badge {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    border-radius: 5px;
+    display: block;
+    flex-shrink: 0;
+}
+
 @media (max-width: 900px) {
     .veh-detail-layout {
         grid-template-columns: 1fr;
