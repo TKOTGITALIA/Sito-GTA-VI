@@ -526,7 +526,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Vapid Caracra 4X4", "en": "Vapid Caracra 4X4" },
+      "name": { "it": "Vapid Caracara 4X4", "en": "Vapid Caracara 4X4" },
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
@@ -553,7 +553,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Declasse Rancher '96", "en": "'96 Declasse Rancher" },
+      "name": { "it": "Declasse Rancher '86", "en": "'86 Declasse Rancher" },
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
@@ -1464,6 +1464,441 @@
     {
       "name": { "it": "Western Zombie Bobber", "en": "" },
       "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Maibatsu Boomazoom", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Bravado Aphid", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "LCC Avarus", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Tuff BMX", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Nagasaki Carbon RS", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Western Cliffhanger '72", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Walter Cruiser", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Walter Crusher", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Dinka Double-T", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Shift-E Fan-E", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Dinka Enduro '72", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Del Perro Erode", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Principe Esskey", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Übermacht FCR 1000", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Principe Lectro", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Walter Lombike", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Maibatsu Manchez", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Western Nightblade", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Nagasaki Nimbe", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Taci Ragno", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Maibatsu Sanchez", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Del Perro Scorcher", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Nagasaki SFB 1000", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Western Sovereign 107", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Nagasaki Street Blazer", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Dinka Verus", "en": "" },
+      "category": "Motocicli, quad e bici",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+
+
+
+    {
+      "name": { "it": "Airgator Airboat 09", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Seashark Azure", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Blade 500", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Calder CB69", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Clarion", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Dingus Como", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Calder Dibnah", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Hulls Flatdeck", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Rugger Fortune", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Rugger Hemming", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Seashark Hydroblast", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Kayak Crest", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Calder Marquis", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Dingus Nepa", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Hulls Pontoon", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Lure predator L20S", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Lure Prepator L35P", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Rugger Rhode", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Bombora S23 CCS", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Hulls Sea Enchantress", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Seashark Sedna", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Calder Shasa", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Speeder 700 GT", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Shitzu Squalo", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Nagasaki Tao", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Calder Torlan", "en": "" },
+      "category": "Imbarcazioni",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""},
+      "workshop":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Calder Yakuruna", "en": "" },
+      "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""},

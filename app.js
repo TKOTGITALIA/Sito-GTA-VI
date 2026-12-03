@@ -479,13 +479,13 @@ function renderVehicles(categoryId, items) {
         return;
     }
 
-    if (activeVehicleTab === "Motocicli, quad e bici") {
+    if (["Motocicli, quad e bici", "Imbarcazioni", "Velivoli"].includes(activeVehicleTab)) {
         tabsBar.classList.add('hidden');
-        const motoItems = items.filter(i => i.category === "Motocicli, quad e bici");
-        renderVehicleSubcategoryDetail(categoryId, items, motoItems, {
+        const flatItems = items.filter(i => i.category === activeVehicleTab);
+        renderVehicleSubcategoryDetail(categoryId, items, flatItems, {
             parentLabel: translateVehicleCategory("VEICOLI").toUpperCase(),
-            titleLabel: translateVehicleCategory("Motocicli, quad e bici").toUpperCase(),
-            defaultClass: translateVehicleCategory("Motocicli, quad e bici").toUpperCase(),
+            titleLabel: translateVehicleCategory(activeVehicleTab).toUpperCase(),
+            defaultClass: translateVehicleCategory(activeVehicleTab).toUpperCase(),
             onBack: () => {
                 activeVehicleTab = "Auto";
                 activeVehicleSubIndex = 0;
