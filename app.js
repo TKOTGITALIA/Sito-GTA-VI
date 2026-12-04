@@ -15,6 +15,16 @@ const CATEGORIES = [
 const DEFAULT_VEHICLE_IMAGE = 'img/veh_placeholder.jpg';
 const ICON_ULTIMATE_EDITION = 'img/icon_ultimate_edition.png';
 const ICON_VINTAGE_VICE_CITY = 'img/icon_vintage_vice_city.png';
+const DEFAULT_GEAR_IMAGE = 'img/gear_placeholder.jpg';
+
+const WORKSHOP_ICONS = {
+    'tuner': 'img/icon_shop_tuner.jpg',
+    'hot rod': 'img/icon_shop_hot_rod.jpg',
+    'di lusso': 'img/icon_shop_di_lusso.jpg',
+    'muscle': 'img/icon_shop_muscle.jpg',
+    'fuoristrada': 'img/icon_shop_fuoristrada.jpg',
+    'lowrider': 'img/icon_shop_lowrider.jpg'
+};
 
 const VEHICLE_STRUCTURE = {
     "Auto": [
@@ -309,12 +319,35 @@ function slugifyVehicleName(itName) {
         .replace(/^_+|_+$/g, '');
 }
 
+function slugifyGearName(itName) {
+    if (!itName) return '';
+    return 'gear_' + itName
+        .toString()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '_')
+        .replace(/^_+|_+$/g, '');
+}
+
 function getItemId(categoryId, item) {
     if (categoryId === 'veicoli') {
         const itName = typeof item.name === 'object' ? item.name.it : item.name;
         return slugifyVehicleName(itName) || item.id;
     }
+    if (categoryId === 'attrezzatura') {
+        const itName = typeof item.name === 'object' ? item.name.it : item.name;
+        return item.id || slugifyGearName(itName);
+    }
     return item.id;
+}
+
+function getGearImagePath(item) {
+    const itName = typeof item?.name === 'object'
+        ? (item.name.it || item.name.en || '')
+        : (item?.name || '');
+    const slug = slugifyGearName(itName);
+    return slug ? `img/${slug}.jpg` : DEFAULT_GEAR_IMAGE;
 }
 
 function getVehicleImagePath(item) {
@@ -342,6 +375,12 @@ function hasUltimateEdition(item) {
 
 function hasVintageViceCity(item) {
     return Boolean(item && (item['vintage vice city'] === true || item.vintage_vice_city === true));
+}
+
+function getWorkshopIconPath(workshopText) {
+    if (!workshopText || typeof workshopText !== 'string') return '';
+    const normalized = workshopText.trim().toLowerCase();
+    return WORKSHOP_ICONS[normalized] || '';
 }
 
 function renderVehicleEditionBadges(container, item, noteEl) {
@@ -408,7 +447,7 @@ async function loadCategory(category) {
 
     const categoryHeaderEl = document.querySelector('.category-header');
     if (categoryHeaderEl) {
-        categoryHeaderEl.classList.toggle('hidden', category.id === 'veicoli');
+        categoryHeaderEl.classList.toggle('hidden', category.id === 'veicoli' || category.id === 'attrezzatura');
     }
 
     try {
@@ -572,11 +611,23 @@ function renderVehicleSubcategoryDetail(categoryId, allItems, subItems, config) 
         const lbl = document.createElement('span');
         lbl.className = 'veh-spec-label';
         lbl.textContent = labelText;
+
+        const valWrap = document.createElement('span');
+        valWrap.className = 'veh-spec-value-wrap';
+
         const val = document.createElement('span');
         val.className = 'veh-spec-value';
+
+        const icon = document.createElement('img');
+        icon.className = 'veh-spec-icon hidden';
+        icon.alt = '';
+
+        valWrap.appendChild(val);
+        valWrap.appendChild(icon);
+
         row.appendChild(lbl);
-        row.appendChild(val);
-        return { row, val };
+        row.appendChild(valWrap);
+        return { row, val, icon };
     }
 
     const classSpec = makeSpecRow(currentLang === 'it' ? 'CLASSE' : 'CLASS');
@@ -624,15 +675,52 @@ function renderVehicleSubcategoryDetail(categoryId, allItems, subItems, config) 
         return !n.trim();
     }
 
+    function getSpecValue(field) {
+        if (!field) return '';
+        if (typeof field === 'object') {
+            return (field[currentLang] || field.it || '').toString().trim();
+        }
+        return field.toString().trim();
+    }
+
+    function setSpecRowVisibility(specObj, textValue, iconPath = '') {
+        const hasText = Boolean(textValue);
+        specObj.row.classList.toggle('hidden', !hasText);
+
+        if (!hasText) {
+            specObj.val.textContent = '';
+            if (specObj.icon) {
+                specObj.icon.src = '';
+                specObj.icon.alt = '';
+                specObj.icon.classList.add('hidden');
+            }
+            return;
+        }
+
+        specObj.val.textContent = textValue.toUpperCase();
+
+        if (specObj.icon) {
+            if (iconPath) {
+                specObj.icon.src = iconPath;
+                specObj.icon.alt = textValue;
+                specObj.icon.classList.remove('hidden');
+            } else {
+                specObj.icon.src = '';
+                specObj.icon.alt = '';
+                specObj.icon.classList.add('hidden');
+            }
+        }
+    }
+
     function selectVehicleAt(idx, shouldScroll = false) {
         if (!subItems.length) {
             vehTitle.textContent = '—';
             vehBadges.innerHTML = '';
             editionNote.textContent = '';
             vehDesc.textContent = '';
-            classSpec.val.textContent = '—';
-            periodSpec.val.textContent = '—';
-            shopSpec.val.textContent = '—';
+            setSpecRowVisibility(classSpec, '');
+            setSpecRowVisibility(periodSpec, '');
+            setSpecRowVisibility(shopSpec, '');
             discStatus.textContent = '—';
             counterEl.textContent = '0 / 0';
             return;
@@ -660,28 +748,23 @@ function renderVehicleSubcategoryDetail(categoryId, allItems, subItems, config) 
             vehDesc.textContent = currentLang === 'it'
                 ? 'Scopri questo elemento per ottenere più dettagli.'
                 : 'Discover this item to view more details.';
-            classSpec.val.textContent = '—';
-            periodSpec.val.textContent = '—';
-            shopSpec.val.textContent = '—';
+            setSpecRowVisibility(classSpec, '');
+            setSpecRowVisibility(periodSpec, '');
+            setSpecRowVisibility(shopSpec, '');
             discStatus.textContent = currentLang === 'it' ? 'NO' : 'NO';
         } else {
             vehTitle.textContent = (item.name?.[currentLang] || item.name?.it || '').toUpperCase();
             renderVehicleEditionBadges(vehBadges, item, editionNote);
             vehDesc.textContent = item.description?.[currentLang] || item.description?.it || '';
 
-            const clsVal = typeof item.class === 'object'
-                ? (item.class?.[currentLang] || item.class?.it)
-                : (item.class || config.defaultClass);
-            const perVal = typeof item.period === 'object'
-                ? (item.period?.[currentLang] || item.period?.it)
-                : (item.period || '—');
-            const shpVal = typeof item.workshop === 'object'
-                ? (item.workshop?.[currentLang] || item.workshop?.it)
-                : (item.workshop || '—');
+            const clsVal = getSpecValue(item.class);
+            const perVal = getSpecValue(item.period);
+            const shpVal = getSpecValue(item.workshop);
+            const shopIconPath = getWorkshopIconPath(shpVal);
 
-            classSpec.val.textContent = (clsVal || '—').toUpperCase();
-            periodSpec.val.textContent = (perVal || '—').toUpperCase();
-            shopSpec.val.textContent = (shpVal || '—').toUpperCase();
+            setSpecRowVisibility(classSpec, clsVal);
+            setSpecRowVisibility(periodSpec, perVal);
+            setSpecRowVisibility(shopSpec, shpVal, shopIconPath);
 
             discStatus.textContent = isChecked
                 ? (currentLang === 'it' ? 'SÌ' : 'YES')
@@ -715,7 +798,14 @@ function renderVehicleSubcategoryDetail(categoryId, allItems, subItems, config) 
         const isChecked = !locked && !!savedProgress[categoryId]?.[getItemId(categoryId, item)];
         card.className = `veh-thumb-card ${idx === selectedIdx ? 'active' : ''} ${isChecked ? 'completed' : ''} ${locked ? 'locked' : ''}`;
 
-        if (locked) {
+        const rawName = typeof item?.name === 'object'
+            ? (item.name?.[currentLang] || item.name?.it || '')
+            : (item?.name || '');
+        const hasNoName = !rawName.trim();
+
+        if (hasNoName) {
+            card.style.backgroundImage = `url('${DEFAULT_VEHICLE_IMAGE}')`;
+        } else if (locked) {
             card.innerHTML = `<span class="veh-lock-icon" aria-hidden="true">🔒</span>`;
         } else {
             applyVehicleCardImage(card, getVehicleImagePath(item));
@@ -860,6 +950,11 @@ function renderItems(categoryId, items) {
         savedProgress[categoryId] = {};
     }
 
+    if (categoryId === 'attrezzatura') {
+        renderGearSection(categoryId, items);
+        return;
+    }
+
     const hasSubcategories = items.some(item => item.category);
 
     if (hasSubcategories) {
@@ -903,16 +998,34 @@ function createItemsGrid(categoryId, displayItems, allCategoryItems) {
         const card = document.createElement('div');
         card.className = `item-card ${isChecked ? 'completed' : ''}`;
 
-        const name = item.name[currentLang] || item.name['it'];
+        const name = item.name?.[currentLang] || item.name?.['it'] || '';
         const desc = item.description ? (item.description[currentLang] || item.description['it']) : '';
 
-        card.innerHTML = `
-            <input type="checkbox" ${isChecked ? 'checked' : ''}>
-            <div>
-                <div class="item-title">${name}</div>
-                ${desc ? `<div class="item-sub">${desc}</div>` : ''}
-            </div>
-        `;
+        if (categoryId === 'attrezzatura') {
+            const imgPath = getGearImagePath(item);
+            card.innerHTML = `
+                <input type="checkbox" ${isChecked ? 'checked' : ''}>
+                <img class="gear-card-thumb" src="${imgPath}" alt="${name}">
+                <div>
+                    <div class="item-title">${name}</div>
+                    ${desc ? `<div class="item-sub">${desc}</div>` : ''}
+                </div>
+            `;
+
+            const thumbImg = card.querySelector('.gear-card-thumb');
+            thumbImg.addEventListener('error', () => {
+                if (thumbImg.src.endsWith(DEFAULT_GEAR_IMAGE)) return;
+                thumbImg.src = DEFAULT_GEAR_IMAGE;
+            }, { once: true });
+        } else {
+            card.innerHTML = `
+                <input type="checkbox" ${isChecked ? 'checked' : ''}>
+                <div>
+                    <div class="item-title">${name}</div>
+                    ${desc ? `<div class="item-sub">${desc}</div>` : ''}
+                </div>
+            `;
+        }
 
         card.addEventListener('click', (e) => {
             const checkbox = card.querySelector('input[type="checkbox"]');
@@ -948,6 +1061,154 @@ function updateNavArrows() {
     if (!prevBtnEl || !nextBtnEl) return;
     prevBtnEl.disabled = activeIndex <= 0;
     nextBtnEl.disabled = activeIndex >= CATEGORIES.length - 1;
+}
+
+function renderGearSection(categoryId, items) {
+    contentEl.innerHTML = '';
+
+    if (!savedProgress[categoryId]) {
+        savedProgress[categoryId] = {};
+    }
+
+    const gearList = Array.isArray(items) ? items : [];
+    let selectedIdx = 0;
+
+    const wrapper = document.createElement('div');
+    wrapper.className = 'gear-detail-layout';
+
+    const leftCol = document.createElement('div');
+    leftCol.className = 'gear-detail-left';
+
+    const grid = document.createElement('div');
+    grid.className = 'gear-thumb-grid';
+
+    const counterEl = document.createElement('div');
+    counterEl.className = 'gear-detail-counter';
+
+    const rightCol = document.createElement('div');
+    rightCol.className = 'gear-detail-right';
+
+    const infoBox = document.createElement('div');
+    infoBox.className = 'gear-info-top';
+
+    const gearTitle = document.createElement('h2');
+    gearTitle.className = 'gear-info-title';
+
+    const gearLine = document.createElement('div');
+    gearLine.className = 'gear-info-line';
+
+    const gearDesc = document.createElement('p');
+    gearDesc.className = 'gear-info-desc';
+
+    infoBox.appendChild(gearTitle);
+    infoBox.appendChild(gearLine);
+    infoBox.appendChild(gearDesc);
+
+    const discoveredRow = document.createElement('div');
+    discoveredRow.className = 'gear-spec-row gear-discovered-toggle';
+
+    const discLbl = document.createElement('span');
+    discLbl.className = 'gear-spec-label';
+    discLbl.textContent = currentLang === 'it' ? 'SCOPERTO' : 'DISCOVERED';
+
+    const discStatus = document.createElement('span');
+    discStatus.className = 'gear-spec-value';
+
+    discoveredRow.appendChild(discLbl);
+    discoveredRow.appendChild(discStatus);
+
+    rightCol.appendChild(infoBox);
+    rightCol.appendChild(discoveredRow);
+
+    function applyGearCardImage(card, imagePath) {
+        const probe = new Image();
+        probe.onload = () => {
+            card.style.backgroundImage = `url('${imagePath}')`;
+        };
+        probe.onerror = () => {
+            card.style.backgroundImage = `url('${DEFAULT_GEAR_IMAGE}')`;
+        };
+        probe.src = imagePath;
+    }
+
+    function selectGearAt(idx) {
+        if (!gearList.length) {
+            gearTitle.textContent = '—';
+            gearDesc.textContent = '';
+            discStatus.textContent = '—';
+            counterEl.textContent = '0 / 0';
+            return;
+        }
+
+        selectedIdx = Math.max(0, Math.min(idx, gearList.length - 1));
+        const item = gearList[selectedIdx];
+        const itemId = getItemId(categoryId, item);
+        const isChecked = !!savedProgress[categoryId]?.[itemId];
+
+        const cards = grid.querySelectorAll('.gear-thumb-card');
+        cards.forEach((c, i) => {
+            c.classList.toggle('active', i === selectedIdx);
+            const cId = getItemId(categoryId, gearList[i]);
+            c.classList.toggle('completed', !!savedProgress[categoryId]?.[cId]);
+        });
+
+        const rawName = typeof item?.name === 'object'
+            ? (item.name?.[currentLang] || item.name?.it || '')
+            : (item?.name || '');
+        const rawDesc = typeof item?.description === 'object'
+            ? (item.description?.[currentLang] || item.description?.it || '')
+            : (item?.description || '');
+
+        gearTitle.textContent = (rawName || '—').toUpperCase();
+        gearDesc.textContent = rawDesc;
+        discStatus.textContent = isChecked
+            ? (currentLang === 'it' ? 'SÌ' : 'YES')
+            : (currentLang === 'it' ? 'NO' : 'NO');
+        counterEl.textContent = `${selectedIdx + 1} / ${gearList.length}`;
+    }
+
+    function toggleCurrentGear() {
+        if (!gearList.length) return;
+        const item = gearList[selectedIdx];
+        const itemId = getItemId(categoryId, item);
+        savedProgress[categoryId][itemId] = !savedProgress[categoryId][itemId];
+        localStorage.setItem('gta6_progress', JSON.stringify(savedProgress));
+        selectGearAt(selectedIdx);
+        updateCategoryStats(categoryId, gearList);
+    }
+
+    discoveredRow.addEventListener('click', toggleCurrentGear);
+
+    gearList.forEach((item, idx) => {
+        const card = document.createElement('button');
+        card.type = 'button';
+        const itemId = getItemId(categoryId, item);
+        const isChecked = !!savedProgress[categoryId]?.[itemId];
+        card.className = `gear-thumb-card ${idx === selectedIdx ? 'active' : ''} ${isChecked ? 'completed' : ''}`;
+
+        applyGearCardImage(card, getGearImagePath(item));
+
+        card.addEventListener('mouseenter', () => selectGearAt(idx));
+        card.addEventListener('click', () => {
+            if (selectedIdx === idx) {
+                toggleCurrentGear();
+            } else {
+                selectGearAt(idx);
+            }
+        });
+
+        grid.appendChild(card);
+    });
+
+    leftCol.appendChild(grid);
+    leftCol.appendChild(counterEl);
+
+    wrapper.appendChild(leftCol);
+    wrapper.appendChild(rightCol);
+    contentEl.appendChild(wrapper);
+
+    selectGearAt(0);
+    updateCategoryStats(categoryId, gearList);
 }
 
 init();

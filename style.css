@@ -1,12 +1,6 @@
 :root {
     --bg-top: #9d599e;
     --bg-bottom: #3e275c;
-    --bg-dark: #140924;
-    --bg-card: #22113b;
-    --bg-hover: #2f1852;
-    --accent-purple: #9d4edd;
-    --accent-pink: #ff2a85;
-    --accent-tropical: #00f5d4;
     --text-main: #ffffff;
     --text-muted: #d6c5eb;
 }
@@ -26,10 +20,13 @@ body {
     overflow-x: hidden;
 }
 
-.hidden {
+.hidden,
+.veh-spec-row.hidden,
+.veh-spec-icon.hidden {
     display: none !important;
 }
 
+/* MENU PRINCIPALE */
 .menu-screen {
     position: relative;
     min-height: 100vh;
@@ -67,11 +64,10 @@ body {
     overflow: hidden;
     border: none;
     border-radius: 0;
-    box-shadow: none;
-    transition: none;
     display: flex;
     align-items: flex-end;
     text-align: left;
+    padding: 0;
 }
 
 .game-card::before {
@@ -88,17 +84,13 @@ body {
 }
 
 .game-card:hover {
-    transform: none;
+    background-color: #1b1128;
     border: none;
-    box-shadow: none;
 }
 
 .game-card.active,
 .game-card.active:hover {
-    transform: none;
     border: 3px solid #ffffff;
-    border-radius: 0;
-    box-shadow: none;
 }
 
 .game-card-label {
@@ -148,11 +140,11 @@ body {
     color: #ffffff;
     font-size: 1.4rem;
     padding: 4px 10px;
-    cursor: pointer;
     line-height: 1;
 }
 
-.nav-arrow-btn:hover {
+.nav-arrow-btn:hover,
+.nav-arrow-btn:disabled {
     background: transparent;
     border: none;
 }
@@ -162,6 +154,7 @@ body {
     cursor: default;
 }
 
+/* SCHERMATA DETTAGLIO */
 .detail-screen {
     min-height: 100vh;
     background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
@@ -176,9 +169,7 @@ body {
     justify-content: space-between;
     align-items: center;
     gap: 12px;
-    padding: 0 0 14px 0;
-    background: transparent;
-    border-bottom: none;
+    padding-bottom: 14px;
 }
 
 .detail-header h1 {
@@ -195,29 +186,13 @@ body {
     font-weight: 600;
 }
 
-.back-btn {
-    background: rgba(20, 10, 32, 0.45);
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    border-radius: 0;
-    color: #ffffff;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-    padding: 6px 14px;
-}
-
-.back-btn:hover {
-    background: #ffffff;
-    color: #1f1130;
-    border-color: #ffffff;
-}
-
 .controls {
     display: flex;
     gap: 10px;
 }
 
-select, button {
+select,
+button {
     background-color: rgba(20, 10, 32, 0.45);
     color: var(--text-main);
     border: 1px solid rgba(255, 255, 255, 0.3);
@@ -232,16 +207,20 @@ button:hover {
     border-color: #ffffff;
 }
 
-.detail-main {
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding: 0;
-    flex: 1;
-    display: flex;
-    flex-direction: column;
+.back-btn {
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 6px 14px;
 }
 
+.back-btn:hover {
+    background: #ffffff;
+    color: #1f1130;
+    border-color: #ffffff;
+}
+
+.detail-main,
 #content-area {
     flex: 1;
     display: flex;
@@ -251,7 +230,6 @@ button:hover {
 .category-header {
     background-color: rgba(20, 10, 32, 0.45);
     padding: 1rem 1.25rem;
-    border-radius: 0;
     margin-bottom: 1.5rem;
     border-left: 4px solid #ffffff;
 }
@@ -262,7 +240,6 @@ button:hover {
 
 #progress-text {
     font-size: 0.95rem;
-    color: #ffffff;
     font-weight: bold;
     letter-spacing: 0.08em;
 }
@@ -271,7 +248,6 @@ button:hover {
     width: 100%;
     height: 8px;
     background-color: rgba(0, 0, 0, 0.35);
-    border-radius: 0;
     margin-top: 6px;
     overflow: hidden;
 }
@@ -283,6 +259,7 @@ button:hover {
     transition: width 0.3s ease;
 }
 
+/* TAB VEICOLI */
 .vehicle-tabs-bar {
     display: flex;
     flex-wrap: wrap;
@@ -294,7 +271,6 @@ button:hover {
 .vehicle-tab-btn {
     background: transparent;
     border: none;
-    border-radius: 0;
     color: rgba(255, 255, 255, 0.85);
     font-size: 1rem;
     font-weight: 700;
@@ -316,6 +292,7 @@ button:hover {
     color: #241336;
 }
 
+/* MENU SOTTOCATEGORIE AUTO */
 .auto-menu-layout {
     display: grid;
     grid-template-columns: minmax(340px, 660px) 1fr;
@@ -346,25 +323,18 @@ button:hover {
     background-position: center;
     background-repeat: no-repeat;
     border: none;
-    border-radius: 0;
-    box-shadow: none;
     padding: 0;
-    cursor: pointer;
     overflow: hidden;
-    transition: none;
 }
 
 .auto-sub-card:hover {
     background-color: rgba(38, 20, 58, 0.65);
     border: none;
-    box-shadow: none;
 }
 
 .auto-sub-card.active,
 .auto-sub-card.active:hover {
     border: 3px solid #ffffff;
-    border-radius: 0;
-    box-shadow: none;
 }
 
 .auto-sub-badge {
@@ -418,8 +388,6 @@ button:hover {
 .auto-info-desc {
     font-family: 'Segoe UI', Arial, sans-serif;
     font-size: 1.05rem;
-    font-weight: 400;
-    letter-spacing: 0.01em;
     color: rgba(255, 255, 255, 0.92);
 }
 
@@ -451,113 +419,7 @@ button:hover {
     font-weight: 700;
 }
 
-.vehicle-sub-back-btn {
-    align-self: flex-start;
-    margin-bottom: 1.2rem;
-    border-radius: 0;
-}
-
-.vehicle-category-section {
-    margin-bottom: 2.5rem;
-}
-
-.vehicle-category-title {
-    color: #ffffff;
-    font-size: 1.35rem;
-    text-transform: uppercase;
-    margin-bottom: 1rem;
-    padding-bottom: 0.35rem;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.35);
-}
-
-.subcategory-section {
-    margin-bottom: 1.75rem;
-}
-
-.subcategory-title {
-    color: #ffffff;
-    font-size: 1.15rem;
-    margin-bottom: 0.75rem;
-    padding-bottom: 0.25rem;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
-}
-
-.items-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
-    gap: 12px;
-}
-
-.item-card {
-    background-color: rgba(20, 10, 32, 0.55);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    padding: 1rem;
-    border-radius: 0;
-    display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    cursor: pointer;
-}
-
-.item-card:hover {
-    background-color: rgba(35, 18, 54, 0.75);
-    border-color: #ffffff;
-}
-
-.item-card.completed {
-    border-color: rgba(255, 255, 255, 0.55);
-    opacity: 0.72;
-}
-
-.item-card.completed .item-title {
-    text-decoration: line-through;
-}
-
-.item-card input[type="checkbox"] {
-    width: 18px;
-    height: 18px;
-    margin-top: 3px;
-    accent-color: #ffffff;
-    cursor: pointer;
-}
-
-.item-title {
-    font-weight: bold;
-    font-size: 1.02rem;
-}
-
-.item-sub {
-    font-size: 0.85rem;
-    color: var(--text-muted);
-    margin-top: 4px;
-}
-
-@media (max-width: 900px) {
-    .detail-screen {
-        padding: 20px;
-    }
-
-    .auto-menu-layout {
-        grid-template-columns: 1fr;
-        gap: 24px;
-    }
-}
-
-@media (max-width: 768px) {
-    .menu-bottom-bar {
-        left: 20px;
-        right: 20px;
-    }
-
-    .cards-carousel {
-        padding: 0 20px;
-    }
-
-    .game-card {
-        flex: 0 0 68vw;
-        height: 65vh;
-    }
-}
+/* DETTAGLIO VEICOLI */
 .veh-detail-layout {
     display: grid;
     grid-template-columns: minmax(340px, 660px) 1fr;
@@ -636,23 +498,16 @@ button:hover {
     background-position: center;
     background-repeat: no-repeat;
     border: none;
-    border-radius: 0;
-    box-shadow: none;
     padding: 0;
-    cursor: pointer;
-    transition: none;
 }
 
 .veh-thumb-card:hover {
     border: none;
-    box-shadow: none;
 }
 
 .veh-thumb-card.active,
 .veh-thumb-card.active:hover {
     border: 3px solid #ffffff;
-    border-radius: 0;
-    box-shadow: none;
 }
 
 .veh-thumb-card.completed {
@@ -689,6 +544,12 @@ button:hover {
     padding: 58px 0 38px 0;
 }
 
+.veh-info-title-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
 .veh-info-title {
     font-family: 'Arial Narrow', 'Roboto Condensed', sans-serif;
     font-size: 1.65rem;
@@ -696,6 +557,29 @@ button:hover {
     letter-spacing: 0.04em;
     color: #ffffff;
     text-transform: uppercase;
+}
+
+.veh-edition-badges {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.veh-edition-badge {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    border-radius: 5px;
+    display: block;
+    flex-shrink: 0;
+}
+
+.veh-edition-note {
+    margin-top: 8px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 0.92rem;
+    color: var(--text-muted);
+    min-height: 1.2em;
 }
 
 .veh-info-line {
@@ -735,6 +619,12 @@ button:hover {
     color: rgba(255, 255, 255, 0.85);
 }
 
+.veh-spec-value-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
 .veh-spec-value {
     font-family: 'Arial Narrow', 'Roboto Condensed', sans-serif;
     font-size: 0.98rem;
@@ -742,9 +632,15 @@ button:hover {
     letter-spacing: 0.06em;
     text-transform: uppercase;
     color: #ffffff;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
+}
+
+.veh-spec-icon {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    border-radius: 4px;
+    display: block;
+    flex-shrink: 0;
 }
 
 .veh-discovered-toggle {
@@ -756,28 +652,213 @@ button:hover {
     background: rgba(255, 255, 255, 0.08);
 }
 
-.veh-info-title-row {
+/* ALTRE CATEGORIE */
+.subcategory-section {
+    margin-bottom: 1.75rem;
+}
+
+.subcategory-title {
+    font-size: 1.15rem;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.25rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 12px;
+}
+
+.item-card {
+    background-color: rgba(20, 10, 32, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 1rem;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.item-card:hover {
+    background-color: rgba(35, 18, 54, 0.75);
+    border-color: #ffffff;
+}
+
+.item-card.completed {
+    border-color: rgba(255, 255, 255, 0.55);
+    opacity: 0.72;
+}
+
+.item-card.completed .item-title {
+    text-decoration: line-through;
+}
+
+.item-card input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-top: 3px;
+    accent-color: #ffffff;
+    cursor: pointer;
+}
+
+.item-title {
+    font-weight: bold;
+    font-size: 1.02rem;
+}
+
+.item-sub {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 4px;
+}
+
+.gear-card-thumb {
+    width: 64px;
+    height: 44px;
+    object-fit: cover;
+    flex-shrink: 0;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.gear-detail-layout {
+    display: grid;
+    grid-template-columns: minmax(340px, 660px) 1fr;
+    gap: 72px;
+    align-items: stretch;
+    flex: 1;
+    min-height: 66vh;
+    margin-top: 12px;
+}
+
+.gear-detail-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.gear-thumb-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 10px;
 }
 
-.veh-edition-badges {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
+.gear-thumb-card {
+    aspect-ratio: 16 / 10;
+    width: 100%;
+    background-color: #d8d5e2;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: none;
+    border-radius: 0;
+    padding: 0;
+    cursor: pointer;
 }
 
-.veh-edition-badge {
-    width: 22px;
-    height: 22px;
-    object-fit: contain;
-    border-radius: 5px;
-    display: block;
-    flex-shrink: 0;
+.gear-thumb-card:hover {
+    border: none;
+}
+
+.gear-thumb-card.active,
+.gear-thumb-card.active:hover {
+    border: 3px solid #ffffff;
+}
+
+.gear-thumb-card.completed {
+    filter: brightness(0.75) saturate(0.8);
+}
+
+.gear-detail-counter {
+    margin-top: 24px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.gear-detail-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 44px 0 36px 0;
+}
+
+.gear-info-title {
+    font-family: 'Arial Narrow', 'Roboto Condensed', sans-serif;
+    font-size: 1.65rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+.gear-info-line {
+    width: 100%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.35);
+    margin: 10px 0 16px;
+}
+
+.gear-info-desc {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.45;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.gear-spec-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.24);
+}
+
+.gear-spec-label {
+    font-family: 'Arial Narrow', 'Roboto Condensed', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.gear-spec-value {
+    font-family: 'Arial Narrow', 'Roboto Condensed', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.gear-discovered-toggle {
+    cursor: pointer;
+    user-select: none;
+}
+
+.gear-discovered-toggle:hover {
+    background: rgba(255, 255, 255, 0.08);
 }
 
 @media (max-width: 900px) {
+    .gear-detail-layout {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .gear-detail-right {
+        padding: 12px 0 0 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .detail-screen {
+        padding: 20px;
+    }
+
+    .auto-menu-layout,
     .veh-detail-layout {
         grid-template-columns: 1fr;
         gap: 24px;
@@ -785,5 +866,21 @@ button:hover {
 
     .veh-detail-right {
         padding: 12px 0 0 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .menu-bottom-bar {
+        left: 20px;
+        right: 20px;
+    }
+
+    .cards-carousel {
+        padding: 0 20px;
+    }
+
+    .game-card {
+        flex: 0 0 68vw;
+        height: 65vh;
     }
 }

@@ -1,9 +1,52 @@
 {
   "items": [
     {
-      "id": "esempio_1",
-      "name": { "it": "Primo elemento", "en": "First item" },
-      "description": { "it": "Dettaglio o posizione", "en": "Detail or location" }
+      "name": { "it": "Binocolo", "en": "" },
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Torcia", "en": "" },
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Borsone", "en": "" },
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Cuffie", "en": "" },
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Piede di Porco", "en": "" },
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Maschere", "en": "" },
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Metal Detector", "en": "" },
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Spadino", "en": "" },
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Grimaldello a Percussione", "en": "" },
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Attrezzo da Taglio", "en": "" },
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Clonatore di Chiavi", "en": "" },
+      "description": { "it": "", "en": "" }
+    },
+    {
+      "name": { "it": "Inibitore delle Mazzette Civetta", "en": "" },
+      "description": { "it": "", "en": "" }
     }
   ]
 }

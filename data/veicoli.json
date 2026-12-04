@@ -169,10 +169,10 @@
       "name": { "it": "Albany Buccaneer '65", "en": "'65 Albany Buccaneer" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Celebre roadster degli anni '60. Un classico americano che combina stile e potenza pura.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni '60, d'epoca","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Declasse Bobcat 500 '55", "en": "’55 Declasse Bobcat 500" },
@@ -187,64 +187,64 @@
       "name": { "it": "Declasse Tulip '72", "en": "'72 Declasse Tulip" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Coupé classica americana, dal tipico stile anni '70. Potrebbe essere dotata di misure di sicurezza moderne.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni '70, d'epoca","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Dundreary Chino '65", "en": "'65 Dundreary Chino" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Berlina elegante degli anni '60, dalla sagoma lunga e spigolosa. Potrebbe essere protetta da misure di sicurezza moderne.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni '60, d'epoca","en":""},
+      "workshop":{"it":"Lowrider","en":""}
     },
     {
       "name": { "it": "Invetero Coquette '64", "en": "'64 Invetero Coquette" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Muscle car compatta, con curve tipiche degli anni '60. Probabilmente è protetta da misure di sicurezza moderne.", "en": "" },
+      "class": {"it":"Sportiva","en":""},
+      "period":{"it":"Anni '60, d'epoca","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Vapid Dominator", "en": "Vapid Dominator" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Muscle car popolare con un profilo imponente, supportato da una potenza notevole.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni 2000, moderno","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Vapid Dominator ASP", "en": "Vapid Dominator ASP" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Variante elegante e aerodinamica della popolare gamma Dominator. Probabilmente è dotata di misure di sicurezza moderne.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni 2000, moderno","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Vapid Dominator GT", "en": "Vapid Dominator GT" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Decappottabile moderna dal design audace e muscolare. Potrebbe essere dotata di misure di sicurezza moderne.", "en": "" },
+      "class": {"it":"Decappottabile","en":""},
+      "period":{"it":"Anni 2020, moderno","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Vapid Dominator '65", "en": "'65 Vapid Dominator" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Muscle car decappottabile d'epoca, dall'iconica sagoma in stile anni '60. Un classico senza tempo.", "en": "" },
+      "class": {"it":"Decappottabile","en":""},
+      "period":{"it":"Anni '60, d'epoca","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Albany Devanity '59", "en": "'59 Albany Devanity" },
@@ -259,19 +259,19 @@
       "name": { "it": "Vapid Ganado '70", "en": "'70 Vapid Ganado" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Muscle truck potente con profilo aggressivo e pianale lungo.", "en": "" },
+      "class": {"it":"Pick-up","en":""},
+      "period":{"it":"Anni '70, d'epoca","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Bravado Gauntlet Hellfire", "en": "Bravado Gauntlet Hellfire" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Muscle car moderna dallo stile rétro. Probabilmente è dotata di misure di sicurezza moderne.", "en": "" },
+      "class": {"it":"Sportiva","en":""},
+      "period":{"it":"Anni 2010, moderno","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Bravado Gauntlet Custom '69", "en": "'69 Bravado Gauntlet Custom" },
@@ -295,64 +295,64 @@
       "name": { "it": "Albany Manana '77", "en": "'77 Albany Manana" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Puro stile anni '70. Linee dritte ed eleganti, cofano allungato e bagagliaio spazioso.", "en": "" },
+      "class": {"it":"Decappottabile","en":""},
+      "period":{"it":"Anni '70, classico","en":""},
+      "workshop":{"it":"Lowrider","en":""}
     },
     {
       "name": { "it": "Imponte Phoenix '77", "en": "'77 Imponte Phoenix" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Muscle car rimasta a lungo popolare negli anni '70. Elegante e potente. A volte questi modelli sono dotati di misure di sicurezza moderne.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni '70, classico","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Declasse Picador '72", "en": "'72 Declasse Picador" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Un veicolo muscle classico dal lungo pianale, spesso protetto da misure di sicurezza moderne.", "en": "" },
+      "class": {"it":"Pick-up","en":""},
+      "period":{"it":"Anni '70, d'epoca","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Vapid Slamvan '56", "en": "'56 Vapid Slamvan" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Pick-up inconfondibile dal classico stile degli anni '50, a volte protetto da misure di sicurezza moderne.", "en": "" },
+      "class": {"it":"Pick-up","en":""},
+      "period":{"it":"Anni '50, d'epoca","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Classique Stallion '68", "en": "'68 Classique Stallion" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Potente muscle car d'epoca, dallo stile aggressivo. Questi modelli sono spesso dotati di misure di sicurezza moderne.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni '60, d'epoca","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Declasse Tulip M-100 '78", "en": "'78 Declasse Tulip M-100" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Muscle car dotata di un'eleganza naturale, dal motore molto potente. A volte questi modelli sono protetti da misure di sicurezza moderne.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni '70, classico","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Declasse Vamos '74", "en": "’74 Declasse Vamos" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Muscle car squadrata degli anni '70, riconoscibile dalle linee nette e pulite e dall'assetto aggressivo.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni '70, d'epoca","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Declasse Vigero ZX Convertible", "en": "Declasse Vigero ZX Convertible" },
@@ -367,19 +367,19 @@
       "name": { "it": "Declasse Yosemite '67", "en": "'67 Declasse Yosemite" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Muscle truck d'epoca, dalle inconfondibili linee nete. Potrebbe essere protetto da misure di sicurezza moderne.", "en": "" },
+      "class": {"it":"Pick-up","en":""},
+      "period":{"it":"Anni '60, d'epoca","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Vapid Stanier '55", "en": "'55 Vapid Stanier" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""},
+      "description": { "it": "Berlina classica degli anni '50, dall'estetica rétro-futurista ricca di cromature. Potrebbe essere dotata di misure di sicurezza moderne. Ricompensa del Pacchetto Vintage Vice City.", "en": "" },
+      "class": {"it":"Di lusso","en":""},
+      "period":{"it":"Anni '50, d'epoca","en":""},
+      "workshop":{"it":"Lowrider","en":""},
       "vintage vice city": true
     },
     {
@@ -409,10 +409,10 @@
       "name": { "it": "BF Bandito '77", "en": "'77 BF Bandito" },
       "category": "Auto",
       "subcategory": "Veicoli Fuoristrada",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Buggy fuoristrada, leggero e ribassato. Ideato appositamente per la guida su fango, sabbia e superfici simili.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni '70, classico","en":""},
+      "workshop":{"it":"Fuoristrada","en":""}
     },
     {
       "name": { "it": "Vapid Dominator Buggy '67", "en": "'67 Vapid Dominator Buggy" },
@@ -485,7 +485,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -494,7 +493,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -503,7 +501,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -512,7 +509,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -521,7 +517,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -530,7 +525,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -539,7 +533,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -548,7 +541,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -557,7 +549,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -566,7 +557,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -575,7 +565,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -584,7 +573,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -593,7 +581,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -602,7 +589,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -611,7 +597,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -620,7 +605,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -629,7 +613,6 @@
       "category": "Auto",
       "subcategory": "Pick-Up",
       "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
       "period":{"it":"","en":""},
       "workshop":{"it":"","en":""}
     },
@@ -928,7 +911,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Pfister Comet '08", "en": "" },
+      "name": { "it": "Pfister Comet '88", "en": "" },
       "category": "Auto",
       "subcategory": "Auto Sportive",
       "description": { "it": "", "en": "" },
@@ -1685,224 +1668,311 @@
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Seashark Azure", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Blade 500", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Calder CB69", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Clarion", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Dingus Como", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Calder Dibnah", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Hulls Flatdeck", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Rugger Fortune", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Rugger Hemming", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Seashark Hydroblast", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Kayak Crest", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Calder Marquis", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Dingus Nepa", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Hulls Pontoon", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Lure predator L20S", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Lure Prepator L35P", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Rugger Rhode", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Bombora S23 CCS", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Hulls Sea Enchantress", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Seashark Sedna", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Calder Shasa", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Speeder 700 GT", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Shitzu Squalo", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Nagasaki Tao", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Calder Torlan", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
     },
     {
       "name": { "it": "Calder Yakuruna", "en": "" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "period":{"it":"","en":""}
+    },
+
+
+
+    {
+      "name": { "it": "Bottcher 015A", "en": "" },
+      "category": "Velivoli",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Bottcher 020", "en": "" },
+      "category": "Velivoli",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Lapwing 300-H", "en": "" },
+      "category": "Velivoli",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Decker Crake", "en": "" },
+      "category": "Velivoli",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Mammoth Dodo", "en": "" },
+      "category": "Velivoli",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Bottcher Duster", "en": "" },
+      "category": "Velivoli",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Lapwing Mallard", "en": "" },
+      "category": "Velivoli",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Lapwing Mammatus", "en": "" },
+      "category": "Velivoli",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Buckingham Maverick", "en": "" },
+      "category": "Velivoli",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Lapwing Nimbus", "en": "" },
+      "category": "Velivoli",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Nagasaki Sea Sparrow", "en": "" },
+      "category": "Velivoli",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Buckingham Shamal", "en": "" },
+      "category": "Velivoli",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Lapwing Streamer 216-C", "en": "" },
+      "category": "Velivoli",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Buckingham Supervolito", "en": "" },
+      "category": "Velivoli",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Buckingham Swift", "en": "" },
+      "category": "Velivoli",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""}
+    },
+    {
+      "name": { "it": "Buckingham Volatus", "en": "" },
+      "category": "Velivoli",
+      "description": { "it": "", "en": "" },
+      "class": {"it":"","en":""},
+      "period":{"it":"","en":""}
     }
   ]
 }
