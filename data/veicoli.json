@@ -178,10 +178,10 @@
       "name": { "it": "Declasse Bobcat 500 '55", "en": "’55 Declasse Bobcat 500" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Pick-up d'epoca degli anni '50, con potenza e peso da vendere. A volte questi modelli sono protetti da misure di sicurezza moderne.", "en": "" },
+      "class": {"it":"Pick-up","en":""},
+      "period":{"it":"Anni '50, d'epoca","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Declasse Tulip '72", "en": "'72 Declasse Tulip" },
@@ -396,10 +396,10 @@
       "name": { "it": "Sirius Transgressor '67", "en": "'67 Sirius Transgressor" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""},
+      "description": { "it": "Muscle car americana per eccellenza. La sua caratteristica presa d'aria sul cofano la rende inconfondibile. Ricompensa della Ultimate Edition.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni '60, d'epoca","en":""},
+      "workshop":{"it":"Muscle","en":""},
       "ultimate edition": true
     },
 
@@ -418,46 +418,46 @@
       "name": { "it": "Vapid Dominator Buggy '67", "en": "'67 Vapid Dominator Buggy" },
       "category": "Auto",
       "subcategory": "Veicoli Fuoristrada",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Muscle car classica convertita per la guida fuoristrada, con sospensioni rialzate.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni '60, d'epoca","en":""},
+      "workshop":{"it":"Fuoristrada","en":""}
     },
     {
       "name": { "it": "MER-CAN Blast", "en": "MER-CAN Blast" },
       "category": "Auto",
       "subcategory": "Veicoli Fuoristrada",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Veicolo di servizio fuoristrada versatile. Piccolo, resistente e molto manovrabile.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni 2020, moderno","en":""},
+      "workshop":{"it":"Nessuna","en":""}
     },
     {
       "name": { "it": "BF Injection '73", "en": "'73 BF Injection" },
       "category": "Auto",
       "subcategory": "Veicoli Fuoristrada",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Auto compatta, convertita per la guida fuoristrada. Le sue curve inconfondibili celano sospensioni rialzate.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni '70, d'epoca","en":""},
+      "workshop":{"it":"Fuoristrada","en":""}
     },
     {
       "name": { "it": "Vapid Marshall", "en": "Vapid Marshall" },
       "category": "Auto",
       "subcategory": "Veicoli Fuoristrada",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Monster truck capace di scavalcare quasi ogni cosa. Di solito questi modelli sono protetti da misure di sicurezza moderne.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni 2020, contemporaneo","en":""},
+      "workshop":{"it":"Nessuna","en":""}
     },
     {
       "name": { "it": "MER-CAN Outlaw", "en": "MER-CAN Outlaw" },
       "category": "Auto",
       "subcategory": "Veicoli Fuoristrada",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Buggy fuoristrada agile. Le sospensioni speciali lo rendono ideale per la guida fuoristrada e capace di salti notevoli.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni 2010, contemporaneo","en":""},
+      "workshop":{"it":"Fuoristrada","en":""}
     },
     {
       "name": { "it": "Bravado Swamp Blaster", "en": "Bravado Swamp Blaster" },
@@ -472,10 +472,10 @@
       "name": { "it": "HVY Wastelander", "en": "HVY Wastelander" },
       "category": "Auto",
       "subcategory": "Veicoli Fuoristrada",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Pick-up fuoristrada poco comune. Potente e resistente, con ampio pianale sul retro.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni 2010, moderno","en":""},
+      "workshop":{"it":"Nessuna","en":""}
     },
 
 
@@ -484,49 +484,49 @@
       "name": { "it": "Bravado Bison", "en": "Bravado Bison" },
       "category": "Auto",
       "subcategory": "Pick-Up",
-      "description": { "it": "", "en": "" },
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Pick-up affidabile, con uno spazio di carico di dimensioni decenti. Amonioso e aerodinamico.", "en": "" },
+      "period":{"it":"Anni 2000, moderno","en":""},
+      "workshop":{"it":"Fuoristrada","en":""}
     },
     {
       "name": { "it": "Bravado Bison 1800", "en": "Bravado Bison 1800" },
       "category": "Auto",
       "subcategory": "Pick-Up",
-      "description": { "it": "", "en": "" },
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Pick-up moderno robusto e dall'abitacolo spazioso, ideale per un'ampia serie di utilizzi.", "en": "" },
+      "period":{"it":"Anni '90, classico","en":""},
+      "workshop":{"it":"Fuoristrada","en":""}
     },
     {
       "name": { "it": "Bravado Bison 3800", "en": "Bravado Bison 3800" },
       "category": "Auto",
       "subcategory": "Pick-Up",
-      "description": { "it": "", "en": "" },
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Pick-up pesante dal pianale lungo, con ruote posteriori doppie. Spesso è protetto da misure di sicurezza moderne.", "en": "" },
+      "period":{"it":"Anni 2010, contemporaneo","en":""},
+      "workshop":{"it":"Fuoristrada","en":""}
     },
     {
       "name": { "it": "Bravado Bison 900 '95", "en": "'95 Bravado Bison 900" },
       "category": "Auto",
       "subcategory": "Pick-Up",
-      "description": { "it": "", "en": "" },
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Pick-up americano tradizionale, dalla resistenza collaudata. Semplice e affidabile.", "en": "" },
+      "period":{"it":"Anni '90, classico","en":""},
+      "workshop":{"it":"Fuoristrada","en":""}
     },
     {
       "name": { "it": "Declasse Bobcat XL '84", "en": "'84 Declasse Bobcat XL" },
       "category": "Auto",
       "subcategory": "Pick-Up",
-      "description": { "it": "", "en": "" },
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Pick-up classico degli anni '80, dotati di un lungo pianale. La resistenza e il design robusto hanno resistito alla prova del tempo.", "en": "" },
+      "period":{"it":"Anni '80, classico","en":""},
+      "workshop":{"it":"Fuoristrada","en":""}
     },
     {
       "name": { "it": "Vapid Caracara 4X4", "en": "Vapid Caracara 4X4" },
       "category": "Auto",
       "subcategory": "Pick-Up",
-      "description": { "it": "", "en": "" },
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Pick-up muscolare dalla sagoma ampia, spesso protetto da misure di sicurezza moderne.", "en": "" },
+      "period":{"it":"Anni 2010, moderno","en":""},
+      "workshop":{"it":"Fuoristrada","en":""}
     },
     {
       "name": { "it": "Karin Contender", "en": "Karin Contender" },
@@ -620,7 +620,7 @@
 
 
     {
-      "name": { "it": "Obey Animus", "en": "" },
+      "name": { "it": "Obey Animus", "en": "Obey Animus" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -629,7 +629,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Karin Asterope GZ", "en": "" },
+      "name": { "it": "Karin Asterope GZ", "en": "Karin Asterope GZ" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -638,7 +638,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Bravado Bogan", "en": "" },
+      "name": { "it": "Bravado Bogan", "en": "Bravado Bogan" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -647,7 +647,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Bravado Buffalo '07", "en": "" },
+      "name": { "it": "Bravado Buffalo '07", "en": "’07 Bravado Buffalo" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -656,7 +656,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Bravado Buffalo '19", "en": "" },
+      "name": { "it": "Bravado Buffalo '19", "en": "’19 Bravado Buffalo" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -665,7 +665,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Dinka Chavos XS", "en": "" },
+      "name": { "it": "Dinka Chavos XS", "en": "Dinka Chavos XS" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -674,7 +674,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Albany Emperor '85", "en": "" },
+      "name": { "it": "Albany Emperor '85", "en": "’85 Albany Emperor" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -683,7 +683,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Karin Feroci '98", "en": "" },
+      "name": { "it": "Karin Feroci '98", "en": "’98 Karin Feroci" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -692,7 +692,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "BF Greta", "en": "" },
+      "name": { "it": "BF Greta", "en": "BF Greta" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -701,7 +701,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Willard Grouse '92", "en": "" },
+      "name": { "it": "Willard Grouse '92", "en": "'92 Willard Grouse" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -710,7 +710,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Declasse Impaler '80", "en": "" },
+      "name": { "it": "Declasse Impaler '80", "en": "’80 Declasse Impaler" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -719,7 +719,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Declasse Impaler '20", "en": "" },
+      "name": { "it": "Declasse Impaler '20", "en": "’20 Declasse Impaler" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -728,7 +728,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Declasse Impaler SZ '95", "en": "" },
+      "name": { "it": "Declasse Impaler SZ '95", "en": "’95 Declasse Impaler SZ" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -737,7 +737,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Karin Intruder", "en": "" },
+      "name": { "it": "Karin Intruder", "en": "Karin Intruder" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -746,7 +746,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Ocelot Jaguar", "en": "" },
+      "name": { "it": "Ocelot Jaguar", "en": "Ocelot Jaguar" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -755,7 +755,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Vapid Lowline", "en": "" },
+      "name": { "it": "Vapid Lowline", "en": "Vapid Lowline" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -764,7 +764,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Declasse Parkland '71", "en": "" },
+      "name": { "it": "Declasse Parkland '71", "en": "’71 Declasse Parkland" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -773,7 +773,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Schyster PMP 700", "en": "" },
+      "name": { "it": "Schyster PMP 700", "en": "Schyster PMP 700" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -782,7 +782,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Albany Primo", "en": "" },
+      "name": { "it": "Albany Primo", "en": "Albany Primo" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -791,7 +791,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Coil Raiden", "en": "" },
+      "name": { "it": "Coil Raiden", "en": "Coil Raiden" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -800,7 +800,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Benefactor Schafter S", "en": "" },
+      "name": { "it": "Benefactor Schafter S", "en": "Benefactor Schafter S" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -809,7 +809,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Vapid Stanier '98", "en": "" },
+      "name": { "it": "Vapid Stanier '98", "en": "’98 Vapid Stanier" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -818,7 +818,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Vapid Stanier 'G2", "en": "" },
+      "name": { "it": "Vapid Stanier G2", "en": "Vapid Stanier G2" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -827,7 +827,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Dinka Sugoi", "en": "" },
+      "name": { "it": "Dinka Sugoi", "en": "Dinka Sugoi" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -836,7 +836,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Sirius Sungrazer '61", "en": "" },
+      "name": { "it": "Sirius Sungrazer '61", "en": "'61 Sirius Sungrazer" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -845,7 +845,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Obey Tailgater S", "en": "" },
+      "name": { "it": "Obey Tailgater S", "en": "Obey Tailgater S" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -854,7 +854,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Willard Transient", "en": "" },
+      "name": { "it": "Willard Transient", "en": "Willard Transient" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -863,7 +863,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Albany V-STR", "en": "" },
+      "name": { "it": "Albany V-STR", "en": "Albany V-STR" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -872,7 +872,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Schyster Woodland '85", "en": "" },
+      "name": { "it": "Schyster Woodland '85", "en": "’85 Schyster Woodland" },
       "category": "Auto",
       "subcategory": "Berline",
       "description": { "it": "", "en": "" },
@@ -884,7 +884,7 @@
 
 
     {
-      "name": { "it": "Bravado Banshee", "en": "" },
+      "name": { "it": "Bravado Banshee", "en": "Bravado Banshee" },
       "category": "Auto",
       "subcategory": "Auto Sportive",
       "description": { "it": "", "en": "" },
@@ -893,7 +893,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Grotti Carbonizzare", "en": "" },
+      "name": { "it": "Grotti Carbonizzare", "en": "Grotti Carbonizzare" },
       "category": "Auto",
       "subcategory": "Auto Sportive",
       "description": { "it": "", "en": "" },
@@ -902,7 +902,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Pfister Comet S2", "en": "" },
+      "name": { "it": "Pfister Comet S2", "en": "Pfister Comet S2" },
       "category": "Auto",
       "subcategory": "Auto Sportive",
       "description": { "it": "", "en": "" },
@@ -911,7 +911,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Pfister Comet '88", "en": "" },
+      "name": { "it": "Pfister Comet '88", "en": "’88 Pfister Comet" },
       "category": "Auto",
       "subcategory": "Auto Sportive",
       "description": { "it": "", "en": "" },
@@ -920,7 +920,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Invetero Coquette", "en": "" },
+      "name": { "it": "Invetero Coquette", "en": "Invetero Coquette" },
       "category": "Auto",
       "subcategory": "Auto Sportive",
       "description": { "it": "", "en": "" },
@@ -929,7 +929,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Invetero Coquette D10", "en": "" },
+      "name": { "it": "Invetero Coquette D10", "en": "Invetero Coquette D10" },
       "category": "Auto",
       "subcategory": "Auto Sportive",
       "description": { "it": "", "en": "" },
@@ -938,7 +938,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Pfister Growler", "en": "" },
+      "name": { "it": "Pfister Growler", "en": "Pfister Growler" },
       "category": "Auto",
       "subcategory": "Auto Sportive",
       "description": { "it": "", "en": "" },
@@ -947,7 +947,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Declasse Mamba GT '64", "en": "" },
+      "name": { "it": "Declasse Mamba GT '64", "en": "’64 Declasse Mamba GT" },
       "category": "Auto",
       "subcategory": "Auto Sportive",
       "description": { "it": "", "en": "" },
@@ -956,7 +956,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Pfister Neon", "en": "" },
+      "name": { "it": "Pfister Neon", "en": "Pfister Neon" },
       "category": "Auto",
       "subcategory": "Auto Sportive",
       "description": { "it": "", "en": "" },
@@ -965,7 +965,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Benefactor Schafter V12", "en": "" },
+      "name": { "it": "Benefactor Schafter V12", "en": "Benefactor Schafter V12" },
       "category": "Auto",
       "subcategory": "Auto Sportive",
       "description": { "it": "", "en": "" },
@@ -974,7 +974,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Übermacht Sentinel '85", "en": "" },
+      "name": { "it": "Übermacht Sentinel '85", "en": "'85 Übermacht Sentinel" },
       "category": "Auto",
       "subcategory": "Auto Sportive",
       "description": { "it": "", "en": "" },
@@ -983,7 +983,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Emperor Sultan", "en": "" },
+      "name": { "it": "Emperor Sultan", "en": "Emperor Sultan" },
       "category": "Auto",
       "subcategory": "Auto Sportive",
       "description": { "it": "", "en": "" },
@@ -992,7 +992,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "", "en": "" },
+      "name": { "it": "Kit Car della Reynolds", "en": "Reynolds Kit Car" },
       "category": "Auto",
       "subcategory": "Auto Sportive",
       "description": { "it": "", "en": "" },
@@ -1005,7 +1005,7 @@
 
 
     {
-      "name": { "it": "Grotti Cheetah '95", "en": "" },
+      "name": { "it": "Grotti Cheetah '95", "en": "’95 Grotti Cheetah" },
       "category": "Auto",
       "subcategory": "Supercar",
       "description": { "it": "", "en": "" },
@@ -1014,7 +1014,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Progen Emerus", "en": "" },
+      "name": { "it": "Progen Emerus", "en": "Progen Emerus" },
       "category": "Auto",
       "subcategory": "Supercar",
       "description": { "it": "", "en": "" },
@@ -1023,7 +1023,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Piccia Furia", "en": "" },
+      "name": { "it": "Piccia Furia", "en": "Piccia Furia" },
       "category": "Auto",
       "subcategory": "Supercar",
       "description": { "it": "", "en": "" },
@@ -1032,7 +1032,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Pegassi Infernus '96", "en": "" },
+      "name": { "it": "Pegassi Infernus '96", "en": "’96 Pegassi Infernus" },
       "category": "Auto",
       "subcategory": "Supercar",
       "description": { "it": "", "en": "" },
@@ -1041,7 +1041,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Grotti Itali RSX", "en": "" },
+      "name": { "it": "Grotti Itali RSX", "en": "Grotti Itali RSX" },
       "category": "Auto",
       "subcategory": "Supercar",
       "description": { "it": "", "en": "" },
@@ -1050,7 +1050,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Pegassi Tempesta", "en": "" },
+      "name": { "it": "Pegassi Tempesta", "en": "Pegassi Tempesta" },
       "category": "Auto",
       "subcategory": "Supercar",
       "description": { "it": "", "en": "" },
@@ -1059,7 +1059,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Truffade Thrax", "en": "" },
+      "name": { "it": "Truffade Thrax", "en": "Truffade Thrax" },
       "category": "Auto",
       "subcategory": "Supercar",
       "description": { "it": "", "en": "" },
@@ -1068,7 +1068,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Pegassi Vitello", "en": "" },
+      "name": { "it": "Pegassi Vitello", "en": "Pegassi Vitello" },
       "category": "Auto",
       "subcategory": "Supercar",
       "description": { "it": "", "en": "" },
@@ -1077,7 +1077,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Granforma Zorrusso", "en": "" },
+      "name": { "it": "Granforma Zorrusso", "en": "Granforma Zorrusso" },
       "category": "Auto",
       "subcategory": "Supercar",
       "description": { "it": "", "en": "" },
@@ -1089,7 +1089,7 @@
 
 
     {
-      "name": { "it": "Vapid Aleutian", "en": "" },
+      "name": { "it": "Vapid Aleutian", "en": "Vapid Aleutian" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1098,7 +1098,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Karin Allander", "en": "" },
+      "name": { "it": "Karin Allander", "en": "Karin Allander" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1107,7 +1107,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Pfister Astron", "en": "" },
+      "name": { "it": "Pfister Astron", "en": "Pfister Astron" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1116,7 +1116,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Gallivanter Baller", "en": "" },
+      "name": { "it": "Gallivanter Baller", "en": "Gallivanter Baller" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1125,7 +1125,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Gallivanter Baller ST-D", "en": "" },
+      "name": { "it": "Gallivanter Baller ST-D", "en": "Gallivanter Baller ST-D" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1134,7 +1134,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Albany Cavalcade XL", "en": "" },
+      "name": { "it": "Albany Cavalcade XL", "en": "Albany Cavalcade XL" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1143,7 +1143,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Canis Crawler '82", "en": "" },
+      "name": { "it": "Canis Crawler '82", "en": "’82 Canis Crawler" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1152,7 +1152,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Bravado Dorado", "en": "" },
+      "name": { "it": "Bravado Dorado", "en": "Bravado Dorado" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1161,7 +1161,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Benefactor Dubsta", "en": "" },
+      "name": { "it": "Benefactor Dubsta", "en": "Benefactor Dubsta" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1170,7 +1170,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Declasse Granger", "en": "" },
+      "name": { "it": "Declasse Granger", "en": "Declasse Granger" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1179,7 +1179,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Declasse Granger 3600LX", "en": "" },
+      "name": { "it": "Declasse Granger 3600LX", "en": "Declasse Granger 3600LX" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1188,7 +1188,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Bravado Gresley XT", "en": "" },
+      "name": { "it": "Bravado Gresley XT", "en": "Bravado Gresley XT" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1197,7 +1197,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Annis Hellion '95", "en": "" },
+      "name": { "it": "Annis Hellion '95", "en": "Annis Hellion '95" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1206,7 +1206,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Buckingham Jubilee", "en": "" },
+      "name": { "it": "Buckingham Jubilee", "en": "Buckingham Jubilee" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1215,7 +1215,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Canis Kamacho", "en": "" },
+      "name": { "it": "Canis Kamacho", "en": "Canis Kamacho" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1224,7 +1224,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Dundreary Landstalker XL", "en": "" },
+      "name": { "it": "Dundreary Landstalker XL", "en": "Dundreary Landstalker XL" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1233,7 +1233,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Canis Mesa", "en": "" },
+      "name": { "it": "Canis Mesa", "en": "Canis Mesa" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1242,7 +1242,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Vapid Montagne", "en": "" },
+      "name": { "it": "Vapid Montagne", "en": "Vapid Montagne" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1251,7 +1251,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Vapid Montagne XL", "en": "" },
+      "name": { "it": "Vapid Montagne XL", "en": "Vapid Montagne XL" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1260,7 +1260,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Übermacht Rebla GTS", "en": "" },
+      "name": { "it": "Übermacht Rebla GTS", "en": "Übermacht Rebla GTS" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1269,7 +1269,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Pegassi Toros", "en": "" },
+      "name": { "it": "Pegassi Toros", "en": "Pegassi Toros" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
@@ -1278,7 +1278,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Benefactor XLS", "en": "" },
+      "name": { "it": "Benefactor XLS", "en": "Benefactor XLS" },
       "category": "Auto",
       "subcategory": "SUV",
       "description": { "it": "", "en": "" },
