@@ -386,10 +386,10 @@
       "name": { "it": "Schyster Deviant ’72", "en": "’72 Schyster Deviant" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""},
+      "description": { "it": "Muscle car elegante degli anni '70, caratterizzata da curve accentuate e da un assetto audace e aggressivo. Ricompensa della Ultimate Edition.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni '60, d'epoca","en":""},
+      "workshop":{"it":"Muscle","en":""},
       "ultimate edition": true
     },
     {
@@ -1300,7 +1300,7 @@
 
 
     {
-      "name": { "it": "Brute Boxville", "en": "" },
+      "name": { "it": "Brute Boxville", "en": "Brute Boxville" },
       "category": "Auto",
       "subcategory": "Furgoni",
       "description": { "it": "", "en": "" },
@@ -1309,7 +1309,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Declasse Burrito '98", "en": "" },
+      "name": { "it": "Declasse Burrito '98", "en": "'98 Declasse Burrito" },
       "category": "Auto",
       "subcategory": "Furgoni",
       "description": { "it": "", "en": "" },
@@ -1318,7 +1318,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Osprey Journey '78", "en": "" },
+      "name": { "it": "Osprey Journey '78", "en": "'78 Osprey Journey" },
       "category": "Auto",
       "subcategory": "Furgoni",
       "description": { "it": "", "en": "" },
@@ -1327,7 +1327,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Willard Moocher '83", "en": "" },
+      "name": { "it": "Willard Moocher '83", "en": "'83 Willard Moocher" },
       "category": "Auto",
       "subcategory": "Furgoni",
       "description": { "it": "", "en": "" },
@@ -1336,7 +1336,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Vapid Rumpo", "en": "" },
+      "name": { "it": "Vapid Rumpo", "en": "Vapid Rumpo" },
       "category": "Auto",
       "subcategory": "Furgoni",
       "description": { "it": "", "en": "" },
@@ -1345,7 +1345,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Vapid Shifter", "en": "" },
+      "name": { "it": "Vapid Shifter", "en": "Vapid Shifter" },
       "category": "Auto",
       "subcategory": "Furgoni",
       "description": { "it": "", "en": "" },
@@ -1354,7 +1354,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Vapid Shuttle", "en": "" },
+      "name": { "it": "Vapid Shuttle", "en": "Vapid Shuttle" },
       "category": "Auto",
       "subcategory": "Furgoni",
       "description": { "it": "", "en": "" },
@@ -1363,7 +1363,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Bravado Sojourn", "en": "" },
+      "name": { "it": "Bravado Sojourn", "en": "Bravado Sojourn" },
       "category": "Auto",
       "subcategory": "Furgoni",
       "description": { "it": "", "en": "" },
@@ -1372,7 +1372,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Vapid Speedo", "en": "" },
+      "name": { "it": "Vapid Speedo", "en": "Vapid Speedo" },
       "category": "Auto",
       "subcategory": "Furgoni",
       "description": { "it": "", "en": "" },
@@ -1381,7 +1381,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Benefactor Spritz", "en": "" },
+      "name": { "it": "Benefactor Spritz", "en": "Benefactor Spritz" },
       "category": "Auto",
       "subcategory": "Furgoni",
       "description": { "it": "", "en": "" },
@@ -1390,7 +1390,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Willard Trotter '95", "en": "" },
+      "name": { "it": "Willard Trotter '95", "en": "'95 Willard Trotter" },
       "category": "Auto",
       "subcategory": "Furgoni",
       "description": { "it": "", "en": "" },
@@ -1399,7 +1399,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Karin Vivanite", "en": "" },
+      "name": { "it": "Karin Vivanite", "en": "Karin Vivanite" },
       "category": "Auto",
       "subcategory": "Furgoni",
       "description": { "it": "", "en": "" },
@@ -1408,7 +1408,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Bravado Youga '74", "en": "" },
+      "name": { "it": "Bravado Youga '74", "en": "'74 Bravado Youga" },
       "category": "Auto",
       "subcategory": "Furgoni",
       "description": { "it": "", "en": "" },
@@ -1417,7 +1417,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Bravado Youga XL '79", "en": "" },
+      "name": { "it": "Bravado Youga XL '79", "en": "'79 Bravado Youga XL" },
       "category": "Auto",
       "subcategory": "Furgoni",
       "description": { "it": "", "en": "" },
@@ -1429,7 +1429,7 @@
 
 
     {
-      "name": { "it": "Endurex Aerobike", "en": "" },
+      "name": { "it": "Endurex Aerobike", "en": "Endurex Aerobike" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1437,7 +1437,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Principe Alvino V1", "en": "" },
+      "name": { "it": "Principe Alvino V1", "en": "Principe Alvino V1" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1445,7 +1445,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Western Zombie Bobber", "en": "" },
+      "name": { "it": "Western Zombie Bobber", "en": "Western Zombie Bobber" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1453,7 +1453,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Maibatsu Boomazoom", "en": "" },
+      "name": { "it": "Maibatsu Boomazoom", "en": "Maibatsu Boomazoom" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1461,7 +1461,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Bravado Aphid", "en": "" },
+      "name": { "it": "Bravado Aphid", "en": "Bravado Aphid" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1469,7 +1469,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "LCC Avarus", "en": "" },
+      "name": { "it": "LCC Avarus", "en": "LCC Avarus" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1477,7 +1477,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Tuff BMX", "en": "" },
+      "name": { "it": "Tuff BMX", "en": "Tuff BMX" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1485,7 +1485,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Nagasaki Carbon RS", "en": "" },
+      "name": { "it": "Nagasaki Carbon RS", "en": "Nagasaki Carbon RS" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1493,7 +1493,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Western Cliffhanger '72", "en": "" },
+      "name": { "it": "Western Cliffhanger '72", "en": "'72 Western Cliffhanger" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1501,7 +1501,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Walter Cruiser", "en": "" },
+      "name": { "it": "Walter Cruiser", "en": "Walter Cruiser" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1509,7 +1509,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Walter Crusher", "en": "" },
+      "name": { "it": "Walter Crusher", "en": "Walter Crusher" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1517,7 +1517,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Dinka Double-T", "en": "" },
+      "name": { "it": "Dinka Double-T", "en": "Dinka Double-T" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1525,7 +1525,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Shift-E Fan-E", "en": "" },
+      "name": { "it": "Shift-E Fan-E", "en": "Shift-E Fan-E" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1533,7 +1533,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Dinka Enduro '72", "en": "" },
+      "name": { "it": "Dinka Enduro '72", "en": "'72 Dinka Enduro" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1541,7 +1541,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Del Perro Erode", "en": "" },
+      "name": { "it": "Del Perro Erode", "en": "Del Perro Erode" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1549,7 +1549,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Principe Esskey", "en": "" },
+      "name": { "it": "Principe Esskey", "en": "Principe Esskey" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1557,7 +1557,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Übermacht FCR 1000", "en": "" },
+      "name": { "it": "Übermacht FCR 1000", "en": "Übermacht FCR 1000" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1565,7 +1565,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Principe Lectro", "en": "" },
+      "name": { "it": "Principe Lectro", "en": "Principe Lectro" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1573,7 +1573,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Walter Lombike", "en": "" },
+      "name": { "it": "Walter Lombike", "en": "Walter Lombike" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1581,7 +1581,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Maibatsu Manchez", "en": "" },
+      "name": { "it": "Maibatsu Manchez", "en": "Maibatsu Manchez" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1589,7 +1589,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Western Nightblade", "en": "" },
+      "name": { "it": "Western Nightblade", "en": "Western Nightblade" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1597,7 +1597,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Nagasaki Nimbe", "en": "" },
+      "name": { "it": "Nagasaki Nimbe", "en": "Nagasaki Nimbe" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1605,7 +1605,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Taci Ragno", "en": "" },
+      "name": { "it": "Taci Ragno", "en": "Taci Ragno" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1613,7 +1613,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Maibatsu Sanchez", "en": "" },
+      "name": { "it": "Maibatsu Sanchez", "en": "Maibatsu Sanchez" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1621,7 +1621,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Del Perro Scorcher", "en": "" },
+      "name": { "it": "Del Perro Scorcher", "en": "Del Perro Scorcher" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1629,7 +1629,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Nagasaki SFB 1000", "en": "" },
+      "name": { "it": "Nagasaki SFB 1000", "en": "Nagasaki SFB 1000" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1637,7 +1637,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Western Sovereign 107", "en": "" },
+      "name": { "it": "Western Sovereign 107", "en": "Western Sovereign 107" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1645,7 +1645,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Nagasaki Street Blazer", "en": "" },
+      "name": { "it": "Nagasaki Street Blazer", "en": "Nagasaki Street Blazer" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1653,7 +1653,7 @@
       "workshop":{"it":"","en":""}
     },
     {
-      "name": { "it": "Dinka Verus", "en": "" },
+      "name": { "it": "Dinka Verus", "en": "Dinka Verus" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1664,42 +1664,42 @@
 
 
     {
-      "name": { "it": "Airgator Airboat 09", "en": "" },
+      "name": { "it": "Airgator Airboat 09", "en": "Airgator Airboat 09" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Seashark Azure", "en": "" },
+      "name": { "it": "Seashark Azure", "en": "Seashark Azure" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Blade 500", "en": "" },
+      "name": { "it": "Blade 500", "en": "Blade 500" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Calder CB69", "en": "" },
+      "name": { "it": "Calder CB69", "en": "Calder CB69" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Clarion", "en": "" },
+      "name": { "it": "Clarion", "en": "Calder CB69" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Dingus Como", "en": "" },
+      "name": { "it": "Dingus Como", "en": "Dingus Como" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1713,147 +1713,147 @@
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Calder Dibnah", "en": "" },
+      "name": { "it": "Calder Dibnah", "en": "Calder Dibnah" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Hulls Flatdeck", "en": "" },
+      "name": { "it": "Hulls Flatdeck", "en": "Hulls Flatdeck" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Rugger Fortune", "en": "" },
+      "name": { "it": "Rugger Fortune", "en": "Rugger Fortune" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Rugger Hemming", "en": "" },
+      "name": { "it": "Rugger Hemming", "en": "Rugger Hemming" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Seashark Hydroblast", "en": "" },
+      "name": { "it": "Seashark Hydroblast", "en": "Seashark Hydroblast" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Kayak Crest", "en": "" },
+      "name": { "it": "Kayak Crest", "en": "Kayak Crest" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Calder Marquis", "en": "" },
+      "name": { "it": "Calder Marquis", "en": "Calder Marquis" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Dingus Nepa", "en": "" },
+      "name": { "it": "Dingus Nepa", "en": "Dingus Nepa" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Hulls Pontoon", "en": "" },
+      "name": { "it": "Hulls Pontoon", "en": "Hulls Pontoon" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Lure predator L20S", "en": "" },
+      "name": { "it": "Lure predator L20S", "en": "Lure predator L20S" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Lure Prepator L35P", "en": "" },
+      "name": { "it": "Lure Prepator L35P", "en": "Lure Prepator L35P" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Rugger Rhode", "en": "" },
+      "name": { "it": "Rugger Rhode", "en": "Rugger Rhode" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Bombora S23 CCS", "en": "" },
+      "name": { "it": "Bombora S23 CCS", "en": "Bombora S23 CCS" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Hulls Sea Enchantress", "en": "" },
+      "name": { "it": "Hulls Sea Enchantress", "en": "Hulls Sea Enchantress" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Seashark Sedna", "en": "" },
+      "name": { "it": "Seashark Sedna", "en": "Seashark Sedna" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Calder Shasa", "en": "" },
+      "name": { "it": "Calder Shasa", "en": "Calder Shasa" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Speeder 700 GT", "en": "" },
+      "name": { "it": "Speeder 700 GT", "en": "Speeder 700 GT" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Shitzu Squalo", "en": "" },
+      "name": { "it": "Shitzu Squalo", "en": "Shitzu Squalo" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Nagasaki Tao", "en": "" },
+      "name": { "it": "Nagasaki Tao", "en": "Nagasaki Tao" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Calder Torlan", "en": "" },
+      "name": { "it": "Calder Torlan", "en": "Calder Torlan" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Calder Yakuruna", "en": "" },
+      "name": { "it": "Calder Yakuruna", "en": "Calder Yakuruna" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1863,112 +1863,112 @@
 
 
     {
-      "name": { "it": "Bottcher 015A", "en": "" },
+      "name": { "it": "Bottcher 015A", "en": "Bottcher 015A" },
       "category": "Velivoli",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Bottcher 020", "en": "" },
+      "name": { "it": "Bottcher 020", "en": "Bottcher 020" },
       "category": "Velivoli",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Lapwing 300-H", "en": "" },
+      "name": { "it": "Lapwing 300-H", "en": "Lapwing 300-H" },
       "category": "Velivoli",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Decker Crake", "en": "" },
+      "name": { "it": "Decker Crake", "en": "Decker Crake" },
       "category": "Velivoli",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Mammoth Dodo", "en": "" },
+      "name": { "it": "Mammoth Dodo", "en": "Mammoth Dodo" },
       "category": "Velivoli",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Bottcher Duster", "en": "" },
+      "name": { "it": "Bottcher Duster", "en": "Bottcher Duster" },
       "category": "Velivoli",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Lapwing Mallard", "en": "" },
+      "name": { "it": "Lapwing Mallard", "en": "Lapwing Mallard" },
       "category": "Velivoli",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Lapwing Mammatus", "en": "" },
+      "name": { "it": "Lapwing Mammatus", "en": "Lapwing Mammatus" },
       "category": "Velivoli",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Buckingham Maverick", "en": "" },
+      "name": { "it": "Buckingham Maverick", "en": "Buckingham Maverick" },
       "category": "Velivoli",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Lapwing Nimbus", "en": "" },
+      "name": { "it": "Lapwing Nimbus", "en": "Lapwing Nimbus" },
       "category": "Velivoli",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Nagasaki Sea Sparrow", "en": "" },
+      "name": { "it": "Nagasaki Sea Sparrow", "en": "Nagasaki Sea Sparrow" },
       "category": "Velivoli",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Buckingham Shamal", "en": "" },
+      "name": { "it": "Buckingham Shamal", "en": "Buckingham Shamal" },
       "category": "Velivoli",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Lapwing Streamer 216-C", "en": "" },
+      "name": { "it": "Lapwing Streamer 216-C", "en": "Lapwing Streamer 216-C" },
       "category": "Velivoli",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Buckingham Supervolito", "en": "" },
+      "name": { "it": "Buckingham Supervolito", "en": "Buckingham Supervolito" },
       "category": "Velivoli",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Buckingham Swift", "en": "" },
+      "name": { "it": "Buckingham Swift", "en": "Buckingham Swift" },
       "category": "Velivoli",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Buckingham Volatus", "en": "" },
+      "name": { "it": "Buckingham Volatus", "en": "Buckingham Volatus" },
       "category": "Velivoli",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},

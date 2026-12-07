@@ -2,14 +2,14 @@ const CATEGORIES = [
     { id: 'veicoli', file: 'veicoli.json', label: { it: 'VEICOLI', en: 'VEHICLES' }, image: 'img/veicoli.jpg' },
     { id: 'armi', file: 'armi.json', label: { it: 'ARMI', en: 'WEAPONS' }, image: 'img/armi.jpg' },
     { id: 'animali', file: 'animali.json', label: { it: 'ANIMALI', en: 'ANIMALS' }, image: 'img/animali.jpg' },
-    { id: 'attrezzatura', file: 'attrezzatura.json', label: { it: 'ATTREZZATURA', en: 'GEAR' }, image: 'img/attrezzatura.jpg' },
+    { id: 'attrezzatura', file: 'attrezzatura.json', label: { it: 'ATTREZZATURA', en: 'EQUIPMENT' }, image: 'img/attrezzatura.jpg' },
     { id: 'collezioni', file: 'collezioni.json', label: { it: 'COLLEZIONI', en: 'COLLECTIBLES' }, image: 'img/collezioni.jpg' },
     { id: 'attivita', file: 'attivita.json', label: { it: 'ATTIVITÀ', en: 'ACTIVITIES' }, image: 'img/attivita.jpg' },
     { id: 'contatti', file: 'contatti.json', label: { it: 'CONTATTI', en: 'CONTACTS' }, image: 'img/contatti.jpg' },
     { id: 'bande', file: 'bande.json', label: { it: 'BANDE', en: 'GANGS' }, image: 'img/bande.jpg' },
-    { id: 'rapine', file: 'rapine.json', label: { it: 'RAPINE', en: 'HEISTS' }, image: 'img/rapine.jpg' },
+    { id: 'rapine', file: 'rapine.json', label: { it: 'RAPINE', en: 'ROBBERIES' }, image: 'img/rapine.jpg' },
     { id: 'sfide', file: 'sfide.json', label: { it: 'SFIDE', en: 'CHALLENGES' }, image: 'img/sfide.jpg' },
-    { id: 'riassunto', file: 'riassunto.json', label: { it: 'RIASSUNTO DELLA STORIA', en: 'STORY SUMMARY' }, image: 'img/riassunto.jpg' }
+    { id: 'riassunto', file: 'riassunto.json', label: { it: 'RIASSUNTO DELLA STORIA', en: 'STORY RECAP' }, image: 'img/riassunto.jpg' }
 ];
 
 const DEFAULT_VEHICLE_IMAGE = 'img/veh_placeholder.jpg';
@@ -85,16 +85,55 @@ const VEHICLE_TRANSLATIONS = {
     categories: {
         en: {
             "Auto": "Cars",
-            "Motocicli, quad e bici": "Motorcycles, ATVs & Bicycles",
-            "Imbarcazioni": "Boats",
+            "Motocicli, quad e bici": "Bikes",
+            "Imbarcazioni": "Watercraft",
             "Velivoli": "Aircraft",
             "Servizio": "Service",
-            "Speciali": "Special"
+            "Speciali": "Standout"
         }
     },
     subcategories: {
         en: {
-            
+            "Coupé": "Coupes",
+            "Veicoli Muscle": "Muscle Cars",
+            "Veicoli Fuoristrada": "Off-Road Vehicles",
+            "Pick-Up": "Pickups",
+            "Berline": "Sedans",
+            "Auto Sportive": "Sports Cars",
+            "Supercar": "Supercars",
+            "SUV": "SUVs",
+            "Furgoni": "VANs",
+            "Camion": "Trucks",
+            "Veicoli di servizio": "Utility Vehicles",
+            "Veicoli d'Emergenza": "Emergency Vehicles",
+            "Veicoli Militari": "Military Vehicles",
+            "Veicoli Industriali": "Industrial Vehicles",
+            "Veicoli da Trasporto": "Transport Vehicles",
+            "Ultra-Lusso": "Ultra-Luxe",
+            "Da Gara su Strada": "Street Racer",
+            "Stock Car": "Stock Car",
+            "Moto da Gara": "Race Bikes",
+            "Demolition Derby": "Demolition Derby",
+            "Mudder": "Mudder",
+            "Donk": "Donks",
+            "Lowrider": "Lowriders",
+            "Hot Rod": "Hot Rods",
+            "Pompanti e Muscolosi": "Ripped & Shredded",
+            "Rétro": "Retro",
+            "Fuoristrada": "All-Terrain",
+            "Resi Famosi da Pistoni Ardenti": "Driveshaft Famous",
+            "Chopper": "Chopper",
+            "Promozionali": "Topper",
+            "Scintillanti": "Blinged Up",
+            "Girlypop": "Girlypop",
+            "Patriottici": "Patriot",
+            "Stile da Palude": "Swamp Style",
+            "Per Veri Leonidiani": "Leonida Man",
+            "Belle Arti": "Fine Art",
+            "Forze dell'Ordine": "Law & Order",
+            "A Caccia di Visibilità": "Clout Chaser",
+            "Potenza nei Pedali": "Pedal Power",
+            "Nostalgia": "Throwback"
         }
     }
 };
@@ -104,72 +143,125 @@ const VEHICLE_SUBCATEGORY_INFO = {
         image: "img/auto_coupe.jpg",
         description: {
             it: "Auto per passeggeri, agili e compatte.",
-            en: ""
+            en: "Compact, nimble passenger cars."
         }
     },
     "Veicoli Muscle": {
         image: "img/auto_muscle.jpg",
         description: {
             it: "Veicoli rumorosi, potenti e dallo stile aggressivo.",
-            en: ""
+            en: "Loud, powerful, aggressively styled cars."
         }
     },
     "Veicoli Fuoristrada": {
         image: "img/auto_fuoristrada.jpg",
         description: {
             it: "Veicoli spaziosi, utilizzati per trasportare passeggeri e piccoli carichi.",
-            en: ""
+            en: "Rugged vehicles designed to handle rough terrain."
         }
     },
     "Pick-Up": {
         image: "img/auto_pickup.jpg",
         description: {
             it: "Furgoni con un pianale posteriore per il trasporto merce.",
-            en: ""
+            en: "Trucks with a rear cargo bed for transporting goods."
         }
     },
     "Berline": {
         image: "img/auto_berline.jpg",
         description: {
             it: "Auto di medie dimensioni per passeggeri, con bagaglio standard.",
-            en: ""
+            en: "Midsize passenger cars with a standard trunk."
         }
     },
     "Auto Sportive": {
         image: "img/auto_sportive.jpg",
         description: {
             it: "Auto eleganti, ideate per offrire velocità, accelerazione e manovrabilità.",
-            en: ""
+            en: "Stylish cars built for speed, acceleration, and handling."
         }
     },
     "Supercar": {
         image: "img/auto_supercar.jpg",
         description: {
             it: "Auto sportive di lusso, dalla velocità e dall'accelerazione eccezionali.",
-            en: "."
+            en: "Luxury sports cars with exceptional speed and acceleration."
         }
     },
     "SUV": {
         image: "img/auto_suv.jpg",
         description: {
             it: "Veicoli versatili, adatti sia alla guida urbana che fuoristrada.",
-            en: ""
+            en: "Versatile vehicles suited to both city driving and off-roading."
         }
     },
     "Furgoni": {
         image: "img/auto_furgoni.jpg",
         description: {
             it: "Veicoli spaziosi, utilizzati per trasportare passeggeri e piccoli carichi.",
-            en: ""
+            en: "Spacious vehicles used for transporting small loads and passengers."
         }
     }
 };
+
+const UI_TEXTS = {
+    en: {
+        pageTitle: 'GTA VI - Progress Tracker',
+        langTitle: 'Language',
+        prevSection: 'Previous section',
+        nextSection: 'Next section',
+        backToMenu: '← Progress Menu',
+        defaultCategory: 'Category',
+        loadingData: 'Loading data...',
+        fileNotFound: (file) => `Error.`
+    },
+    it: {
+        pageTitle: 'GTA VI - Sito Progressi',
+        langTitle: 'Lingua',
+        prevSection: 'Sezione precedente',
+        nextSection: 'Sezione successiva',
+        backToMenu: '← Menu Progressi',
+        defaultCategory: 'Categoria',
+        loadingData: 'Caricamento dati...',
+        fileNotFound: (file) => `Errore.`
+    }
+};
+
+function applyStaticTranslations(lang = currentLang) {
+    const dict = UI_TEXTS[lang] || UI_TEXTS.en;
+    document.documentElement.lang = lang;
+    document.title = dict.pageTitle;
+
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+            el.textContent = dict[key];
+        }
+    });
+
+    document.querySelectorAll('[data-i18n-title]').forEach(el => {
+        const key = el.getAttribute('data-i18n-title');
+        if (dict[key]) {
+            el.title = dict[key];
+            if (el.hasAttribute('aria-label')) {
+                el.setAttribute('aria-label', dict[key]);
+            }
+        }
+    });
+    const categoryTitleEl = document.getElementById('current-category-title');
+    if (categoryTitleEl) {
+        categoryTitleEl.setAttribute(
+            'data-prefix',
+            lang === 'en' ? 'PROGRESS / ' : 'PROGRESSO / '
+        );
+    }   
+}
 
 let activeVehicleTab = "Auto";
 let activeVehicleSubIndex = 0;
 let activeVehicleSubFilter = null;
 
-let currentLang = 'it';
+let currentLang = 'en';
 let activeIndex = 0;
 let currentCategory = CATEGORIES[0];
 let savedProgress = JSON.parse(localStorage.getItem('gta6_progress')) || {};
@@ -185,10 +277,20 @@ const progressTextEl = document.getElementById('progress-text');
 const progressBarEl = document.getElementById('progress-bar-fill');
 const resetBtn = document.getElementById('reset-btn');
 const langSelector = document.getElementById('lang-selector');
+const menuLangSelector = document.getElementById('menu-lang-selector');
 const prevBtnEl = document.getElementById('nav-prev-btn');
 const nextBtnEl = document.getElementById('nav-next-btn');
 
+function getGridDelta(key, cols = 3) {
+    if (key === 'ArrowRight') return 1;
+    if (key === 'ArrowLeft') return -1;
+    if (key === 'ArrowDown') return cols;
+    if (key === 'ArrowUp') return -cols;
+    return 0;
+}
+
 function init() {
+    applyStaticTranslations(currentLang);
     renderMenuCards();
     updateCounter();
 
@@ -213,33 +315,101 @@ function init() {
         updateCounter();
     });
 
-    resetBtn.addEventListener('click', () => {
-        if (confirm('Vuoi davvero cancellare tutti i progressi salvati?')) {
-            savedProgress = {};
-            localStorage.removeItem('gta6_progress');
-            loadCategory(currentCategory);
-        }
-    });
-
     if (langSelector) {
+        langSelector.value = currentLang;
         langSelector.addEventListener('change', (e) => {
-            currentLang = e.target.value;
-            renderMenuCards();
-            if (!detailScreenEl.classList.contains('hidden')) {
-                loadCategory(currentCategory);
-            }
+            applyLanguageChange(e.target.value);
+        });
+    }
+
+    if (menuLangSelector) {
+        menuLangSelector.value = currentLang;
+        menuLangSelector.addEventListener('change', (e) => {
+            applyLanguageChange(e.target.value);
         });
     }
 
     document.addEventListener('keydown', (e) => {
-        if (menuScreenEl.classList.contains('hidden')) return;
+        const tag = document.activeElement?.tagName?.toLowerCase();
+        if (tag === 'select' || tag === 'input' || tag === 'textarea') return;
 
-        if (e.key === 'ArrowRight' && activeIndex < CATEGORIES.length - 1) {
-            setActiveCard(activeIndex + 1, true);
-        } else if (e.key === 'ArrowLeft' && activeIndex > 0) {
-            setActiveCard(activeIndex - 1, true);
-        } else if (e.key === 'Enter') {
-            openCategory(CATEGORIES[activeIndex], activeIndex);
+        if (!menuScreenEl.classList.contains('hidden')) {
+            if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+                e.preventDefault();
+                if (activeIndex < CATEGORIES.length - 1) {
+                    setActiveCard(activeIndex + 1, true);
+                }
+            } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+                e.preventDefault();
+                if (activeIndex > 0) {
+                    setActiveCard(activeIndex - 1, true);
+                }
+            } else if (e.key === 'Enter') {
+                e.preventDefault();
+                const targetCategory = CATEGORIES[activeIndex];
+                if (targetCategory && !isComingSoonCategory(targetCategory)) {
+                    openCategory(targetCategory, activeIndex);
+                }
+            }
+            return;
+        }
+
+        if (!detailScreenEl.classList.contains('hidden')) {
+            const delta = getGridDelta(e.key, 3);
+            if (!delta) return;
+
+            const autoCards = contentEl.querySelectorAll('.auto-sub-card');
+            if (autoCards.length > 0) {
+                e.preventDefault();
+                const nextSubIdx = Math.max(0, Math.min(activeVehicleSubIndex + delta, autoCards.length - 1));
+                activeVehicleSubIndex = nextSubIdx;
+                autoCards.forEach((c, i) => c.classList.toggle('active', i === nextSubIdx));
+
+                const subs = VEHICLE_STRUCTURE["Auto"] || [];
+                const subKey = subs[nextSubIdx];
+                if (subKey) {
+                    const titleElSub = contentEl.querySelector('.auto-info-title');
+                    const descElSub = contentEl.querySelector('.auto-info-desc');
+                    const countElSub = contentEl.querySelector('.auto-discovered-count');
+                    const footerElSub = contentEl.querySelector('.auto-grid-counter');
+
+                    if (titleElSub) titleElSub.textContent = translateVehicleSubcategory(subKey).toUpperCase();
+                    const meta = VEHICLE_SUBCATEGORY_INFO[subKey];
+                    if (descElSub) descElSub.textContent = meta ? getLocalizedText(meta.description, currentLang) : '';
+                    if (countElSub) {
+                        const subItems = window.__currentCategoryItems?.filter(i => i.category === "Auto" && i.subcategory === subKey) || [];
+                        const completed = subItems.filter(i => savedProgress['veicoli']?.[getItemId('veicoli', i)]).length;
+                        countElSub.innerHTML = `<strong>${completed}</strong> / ${subItems.length}`;
+                    }
+                    if (footerElSub) footerElSub.textContent = `${nextSubIdx + 1} / ${subs.length}`;
+                }
+
+                if (autoCards[nextSubIdx]) {
+                    autoCards[nextSubIdx].scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                }
+                return;
+            }
+
+            const itemCards = contentEl.querySelectorAll('.veh-thumb-card, .gear-thumb-card');
+            if (itemCards.length > 0) {
+                e.preventDefault();
+                const currentActive = Array.from(itemCards).findIndex(c => c.classList.contains('active'));
+                const startIdx = currentActive >= 0 ? currentActive : 0;
+                const targetIdx = Math.max(0, Math.min(startIdx + delta, itemCards.length - 1));
+                itemCards[targetIdx].dispatchEvent(new Event('mouseenter'));
+                itemCards[targetIdx].scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                return;
+            }
+
+            const genericCards = contentEl.querySelectorAll('.item-card');
+            if (genericCards.length > 0) {
+                e.preventDefault();
+                const currentFocused = Array.from(genericCards).indexOf(document.activeElement);
+                const nextIdx = Math.max(0, Math.min((currentFocused >= 0 ? currentFocused : 0) + delta, genericCards.length - 1));
+                genericCards[nextIdx].setAttribute('tabindex', '0');
+                genericCards[nextIdx].focus({ preventScroll: false });
+                genericCards[nextIdx].scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
         }
     });
 }
@@ -255,9 +425,20 @@ function renderMenuCards() {
             card.style.backgroundImage = `url('${cat.image}')`;
         }
 
+        const comingSoon = isComingSoonCategory(cat);
+        card.classList.toggle('coming-soon', comingSoon);
+        card.setAttribute('aria-disabled', comingSoon ? 'true' : 'false');
+
+        if (comingSoon) {
+            const badge = document.createElement('span');
+            badge.className = 'coming-soon-badge';
+            badge.textContent = getComingSoonLabel();
+            card.appendChild(badge);
+        }
+
         const label = document.createElement('span');
         label.className = 'game-card-label';
-        label.textContent = cat.label[currentLang] || cat.label.it;
+        label.textContent = getLocalizedText(cat.label, currentLang);
 
         card.appendChild(label);
 
@@ -268,6 +449,7 @@ function renderMenuCards() {
         });
 
         card.addEventListener('click', () => {
+            if (isComingSoonCategory(cat)) return;
             openCategory(cat, idx);
         });
 
@@ -442,7 +624,7 @@ function translateVehicleSubcategory(itSubcategory, lang = currentLang) {
 }
 
 async function loadCategory(category) {
-    titleEl.textContent = category.label[currentLang] || category.label.it;
+    titleEl.textContent = getLocalizedText(category.label, currentLang);
     contentEl.innerHTML = '<p>Caricamento dati...</p>';
 
     const categoryHeaderEl = document.querySelector('.category-header');
@@ -481,17 +663,35 @@ function renderVehicles(categoryId, items) {
     tabsBar.className = 'vehicle-tabs-bar';
 
     tabs.forEach(tabKey => {
+        const isLockedTab = isComingSoonVehicleTab(tabKey);
+
+        const tabWrapper = document.createElement('div');
+        tabWrapper.className = `vehicle-tab-item ${isLockedTab ? 'coming-soon' : ''}`;
+
+        if (isLockedTab) {
+            const topLabel = document.createElement('span');
+            topLabel.className = 'vehicle-tab-soon-label';
+            topLabel.textContent = getComingSoonLabel();
+            tabWrapper.appendChild(topLabel);
+        }
+
         const tabBtn = document.createElement('button');
         tabBtn.type = 'button';
-        tabBtn.className = `vehicle-tab-btn ${tabKey === activeVehicleTab ? 'active' : ''}`;
+        tabBtn.disabled = isLockedTab;
+        tabBtn.className = `vehicle-tab-btn ${tabKey === activeVehicleTab ? 'active' : ''} ${isLockedTab ? 'coming-soon' : ''}`;
         tabBtn.textContent = translateVehicleCategory(tabKey).toUpperCase();
-        tabBtn.addEventListener('click', () => {
-            activeVehicleTab = tabKey;
-            activeVehicleSubIndex = 0;
-            activeVehicleSubFilter = null;
-            renderVehicles(categoryId, items);
-        });
-        tabsBar.appendChild(tabBtn);
+
+        if (!isLockedTab) {
+            tabBtn.addEventListener('click', () => {
+                activeVehicleTab = tabKey;
+                activeVehicleSubIndex = 0;
+                activeVehicleSubFilter = null;
+                renderVehicles(categoryId, items);
+            });
+        }
+
+        tabWrapper.appendChild(tabBtn);
+        tabsBar.appendChild(tabWrapper);
     });
 
     contentEl.appendChild(tabsBar);
@@ -502,7 +702,6 @@ function renderVehicles(categoryId, items) {
     }
 
     if (activeVehicleTab === "Auto" && activeVehicleSubFilter) {
-        tabsBar.classList.add('hidden');
         const subItems = items.filter(
             i => i.category === "Auto" && i.subcategory === activeVehicleSubFilter
         );
@@ -519,7 +718,6 @@ function renderVehicles(categoryId, items) {
     }
 
     if (["Motocicli, quad e bici", "Imbarcazioni", "Velivoli"].includes(activeVehicleTab)) {
-        tabsBar.classList.add('hidden');
         const flatItems = items.filter(i => i.category === activeVehicleTab);
         renderVehicleSubcategoryDetail(categoryId, items, flatItems, {
             parentLabel: translateVehicleCategory("VEICOLI").toUpperCase(),
@@ -671,17 +869,13 @@ function renderVehicleSubcategoryDetail(categoryId, allItems, subItems, config) 
 
     function isVehicleLocked(item) {
         if (!item || item.locked) return true;
-        const n = item.name?.[currentLang] || item.name?.it || '';
-        return !n.trim();
-    }
+        const n = getLocalizedText(item.name, currentLang);
+    return !n;
+}
 
     function getSpecValue(field) {
-        if (!field) return '';
-        if (typeof field === 'object') {
-            return (field[currentLang] || field.it || '').toString().trim();
-        }
-        return field.toString().trim();
-    }
+    return getLocalizedText(field, currentLang);
+}
 
     function setSpecRowVisibility(specObj, textValue, iconPath = '') {
         const hasText = Boolean(textValue);
@@ -743,19 +937,19 @@ function renderVehicleSubcategoryDetail(categoryId, allItems, subItems, config) 
         editionNote.textContent = '';
 
         if (locked) {
-            vehTitle.textContent = currentLang === 'it' ? 'ELEMENTO NON SCOPERTO' : 'UNDISCOVERED ITEM';
+            vehTitle.textContent = currentLang === 'it' ? 'NON SCOPERTO' : 'UNDISCOVERED';
             vehBadges.innerHTML = '';
             vehDesc.textContent = currentLang === 'it'
-                ? 'Scopri questo elemento per ottenere più dettagli.'
-                : 'Discover this item to view more details.';
+                ? 'Elemento non ancora conosciuto.'
+                : 'Item not discovered.';
             setSpecRowVisibility(classSpec, '');
             setSpecRowVisibility(periodSpec, '');
             setSpecRowVisibility(shopSpec, '');
             discStatus.textContent = currentLang === 'it' ? 'NO' : 'NO';
         } else {
-            vehTitle.textContent = (item.name?.[currentLang] || item.name?.it || '').toUpperCase();
+            vehTitle.textContent = getLocalizedText(item.name, currentLang).toUpperCase();
+            vehDesc.textContent = getLocalizedText(item.description, currentLang);
             renderVehicleEditionBadges(vehBadges, item, editionNote);
-            vehDesc.textContent = item.description?.[currentLang] || item.description?.it || '';
 
             const clsVal = getSpecValue(item.class);
             const perVal = getSpecValue(item.period);
@@ -798,9 +992,7 @@ function renderVehicleSubcategoryDetail(categoryId, allItems, subItems, config) 
         const isChecked = !locked && !!savedProgress[categoryId]?.[getItemId(categoryId, item)];
         card.className = `veh-thumb-card ${idx === selectedIdx ? 'active' : ''} ${isChecked ? 'completed' : ''} ${locked ? 'locked' : ''}`;
 
-        const rawName = typeof item?.name === 'object'
-            ? (item.name?.[currentLang] || item.name?.it || '')
-            : (item?.name || '');
+        const rawName = getLocalizedText(item?.name, currentLang);
         const hasNoName = !rawName.trim();
 
         if (hasNoName) {
@@ -829,7 +1021,6 @@ function renderVehicleSubcategoryDetail(categoryId, allItems, subItems, config) 
     scrollWrap.appendChild(grid);
     scrollWrap.appendChild(track);
 
-    leftCol.appendChild(breadcrumb);
     leftCol.appendChild(scrollWrap);
     leftCol.appendChild(counterEl);
 
@@ -899,9 +1090,7 @@ function renderAutoSubcategoryMenu(categoryId, items) {
 
         infoTitle.textContent = translateVehicleSubcategory(subKey).toUpperCase();
         const meta = VEHICLE_SUBCATEGORY_INFO[subKey];
-        infoDesc.textContent = meta
-            ? (meta.description[currentLang] || meta.description.it)
-            : '';
+        infoDesc.textContent = meta ? getLocalizedText(meta.description, currentLang) : '';
 
         const subItems = items.filter(i => i.category === "Auto" && i.subcategory === subKey);
         const completed = subItems.filter(i => savedProgress[categoryId]?.[getItemId(categoryId, i)]).length;
@@ -961,7 +1150,7 @@ function renderItems(categoryId, items) {
         const groups = {};
         items.forEach(item => {
             const groupName = item.category
-                ? (item.category[currentLang] || item.category['it'])
+                ? (getLocalizedText(item.category, currentLang) || 'Altro')
                 : 'Altro';
             if (!groups[groupName]) groups[groupName] = [];
             groups[groupName].push(item);
@@ -998,8 +1187,8 @@ function createItemsGrid(categoryId, displayItems, allCategoryItems) {
         const card = document.createElement('div');
         card.className = `item-card ${isChecked ? 'completed' : ''}`;
 
-        const name = item.name?.[currentLang] || item.name?.['it'] || '';
-        const desc = item.description ? (item.description[currentLang] || item.description['it']) : '';
+        const name = getLocalizedText(item.name, currentLang);
+        const desc = getLocalizedText(item.description, currentLang);
 
         if (categoryId === 'attrezzatura') {
             const imgPath = getGearImagePath(item);
@@ -1152,12 +1341,8 @@ function renderGearSection(categoryId, items) {
             c.classList.toggle('completed', !!savedProgress[categoryId]?.[cId]);
         });
 
-        const rawName = typeof item?.name === 'object'
-            ? (item.name?.[currentLang] || item.name?.it || '')
-            : (item?.name || '');
-        const rawDesc = typeof item?.description === 'object'
-            ? (item.description?.[currentLang] || item.description?.it || '')
-            : (item?.description || '');
+        const rawName = getLocalizedText(item?.name, currentLang);
+        const rawDesc = getLocalizedText(item?.description, currentLang);
 
         gearTitle.textContent = (rawName || '—').toUpperCase();
         gearDesc.textContent = rawDesc;
@@ -1209,6 +1394,57 @@ function renderGearSection(categoryId, items) {
 
     selectGearAt(0);
     updateCategoryStats(categoryId, gearList);
+}
+
+function applyLanguageChange(newLang) {
+    currentLang = newLang;
+
+    if (langSelector && langSelector.value !== newLang) {
+        langSelector.value = newLang;
+    }
+    if (menuLangSelector && menuLangSelector.value !== newLang) {
+        menuLangSelector.value = newLang;
+    }
+
+    applyStaticTranslations(currentLang);
+    renderMenuCards();
+    if (!detailScreenEl.classList.contains('hidden')) {
+        loadCategory(currentCategory);
+    }
+}
+
+function isComingSoonCategory(category) {
+    const blocked = [
+        'armi',
+        'animali',
+        'collezioni',
+        'attivita',
+        'attività',
+        'contatti',
+        'bande',
+        'rapine',
+        'sfide',
+        'riassunto della storia'
+    ];
+    const id = String(category?.id || '').trim().toLowerCase();
+    const labelIt = String(category?.label?.it || '').trim().toLowerCase();
+    return blocked.includes(id) || blocked.includes(labelIt);
+}
+
+function isComingSoonVehicleTab(tabKey) {
+    const blocked = ['servizio', 'speciali'];
+    return blocked.includes(String(tabKey || '').trim().toLowerCase());
+}
+
+function getComingSoonLabel() {
+    return currentLang === 'it' ? 'Presto disponibile' : 'Coming soon';
+}
+
+function getLocalizedText(obj, lang = currentLang) {
+    if (!obj) return '';
+    if (typeof obj === 'string') return obj.trim();
+    const val = obj[lang];
+    return typeof val === 'string' ? val.trim() : '';
 }
 
 init();

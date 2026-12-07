@@ -26,7 +26,6 @@ body {
     display: none !important;
 }
 
-/* MENU PRINCIPALE */
 .menu-screen {
     position: relative;
     min-height: 100vh;
@@ -34,6 +33,13 @@ body {
     flex-direction: column;
     justify-content: center;
     padding: 32px 0 64px;
+}
+
+.menu-top-controls {
+    position: fixed;
+    top: 24px;
+    right: 48px;
+    z-index: 15;
 }
 
 .cards-carousel {
@@ -91,6 +97,28 @@ body {
 .game-card.active,
 .game-card.active:hover {
     border: 3px solid #ffffff;
+}
+
+.game-card.coming-soon,
+.game-card.coming-soon:hover {
+    cursor: not-allowed;
+    opacity: 0.72;
+}
+
+.coming-soon-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 3;
+    padding: 5px 10px;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #ffffff;
+    background: rgba(15, 10, 24, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    pointer-events: none;
 }
 
 .game-card-label {
@@ -154,7 +182,6 @@ body {
     cursor: default;
 }
 
-/* SCHERMATA DETTAGLIO */
 .detail-screen {
     min-height: 100vh;
     background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
@@ -181,7 +208,7 @@ body {
 }
 
 .detail-header h1::before {
-    content: "PROGRESSO / ";
+    content: attr(data-prefix);
     color: rgba(255, 255, 255, 0.65);
     font-weight: 600;
 }
@@ -259,13 +286,28 @@ button:hover {
     transition: width 0.3s ease;
 }
 
-/* TAB VEICOLI */
 .vehicle-tabs-bar {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
+    align-items: flex-end;
+    gap: 12px;
     margin-bottom: 24px;
+}
+
+.vehicle-tab-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.vehicle-tab-soon-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 4px;
+    white-space: nowrap;
 }
 
 .vehicle-tab-btn {
@@ -292,7 +334,13 @@ button:hover {
     color: #241336;
 }
 
-/* MENU SOTTOCATEGORIE AUTO */
+.vehicle-tab-btn.coming-soon,
+.vehicle-tab-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+    pointer-events: none;
+}
+
 .auto-menu-layout {
     display: grid;
     grid-template-columns: minmax(340px, 660px) 1fr;
@@ -419,7 +467,6 @@ button:hover {
     font-weight: 700;
 }
 
-/* DETTAGLIO VEICOLI */
 .veh-detail-layout {
     display: grid;
     grid-template-columns: minmax(340px, 660px) 1fr;
@@ -652,7 +699,6 @@ button:hover {
     background: rgba(255, 255, 255, 0.08);
 }
 
-/* ALTRE CATEGORIE */
 .subcategory-section {
     margin-bottom: 1.75rem;
 }
@@ -724,11 +770,11 @@ button:hover {
 .gear-detail-layout {
     display: grid;
     grid-template-columns: minmax(340px, 660px) 1fr;
-    gap: 72px;
+    gap: 64px;
     align-items: stretch;
     flex: 1;
-    min-height: 66vh;
-    margin-top: 12px;
+    min-height: 0;
+    margin-top: 8px;
 }
 
 .gear-detail-left {
@@ -740,11 +786,11 @@ button:hover {
 .gear-thumb-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
+    gap: 9px;
 }
 
 .gear-thumb-card {
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 16 / 9;
     width: 100%;
     background-color: #d8d5e2;
     background-size: cover;
@@ -770,7 +816,7 @@ button:hover {
 }
 
 .gear-detail-counter {
-    margin-top: 24px;
+    margin-top: 18px;
     font-size: 1.05rem;
     font-weight: 600;
     letter-spacing: 0.16em;
@@ -781,7 +827,7 @@ button:hover {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding: 44px 0 36px 0;
+    padding: 28px 0 20px 0;
 }
 
 .gear-info-title {
@@ -842,15 +888,41 @@ button:hover {
     background: rgba(255, 255, 255, 0.08);
 }
 
-@media (max-width: 900px) {
-    .gear-detail-layout {
-        grid-template-columns: 1fr;
-        gap: 24px;
-    }
+.veh-thumb-card,
+.gear-thumb-card {
+    position: relative;
+}
 
-    .gear-detail-right {
-        padding: 12px 0 0 0;
-    }
+.veh-thumb-card.completed,
+.gear-thumb-card.completed {
+    filter: none;
+}
+
+.veh-thumb-card::after,
+.gear-thumb-card::after {
+    content: "";
+    position: absolute;
+    right: 6px;
+    bottom: 6px;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(15, 10, 24, 0.72);
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1;
+    pointer-events: none;
+}
+
+.veh-thumb-card.completed::after,
+.gear-thumb-card.completed::after {
+    content: "✓";
+    background: rgba(15, 10, 24, 0.9);
 }
 
 @media (max-width: 900px) {
@@ -859,17 +931,24 @@ button:hover {
     }
 
     .auto-menu-layout,
-    .veh-detail-layout {
+    .veh-detail-layout,
+    .gear-detail-layout {
         grid-template-columns: 1fr;
         gap: 24px;
     }
 
-    .veh-detail-right {
+    .veh-detail-right,
+    .gear-detail-right {
         padding: 12px 0 0 0;
     }
 }
 
 @media (max-width: 768px) {
+    .menu-top-controls {
+        top: 16px;
+        right: 20px;
+    }
+
     .menu-bottom-bar {
         left: 20px;
         right: 20px;

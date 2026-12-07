@@ -1,52 +1,52 @@
 {
   "items": [
     {
-      "name": { "it": "Binocolo", "en": "" },
-      "description": { "it": "", "en": "" }
+      "name": { "it": "Binocolo", "en": "Binoculars" },
+      "description": { "it": "Utile per osservare i bersagli da lontano, inclusi i nemici e i luoghi da rapinare. Può tornare utile anche per studiare gli animali a distanza.", "en": "Used to scope out far-off targets, including enemies and robbery locations. Can also be used to study an animal from a distance." }
     },
     {
-      "name": { "it": "Torcia", "en": "" },
-      "description": { "it": "", "en": "" }
+      "name": { "it": "Torcia", "en": "Flashlight" },
+      "description": { "it": "Illumina gli ambienti bui, ma non può sostituire un'arma.", "en": "Illuminates dark environments, but it's no substitute for a weapon." }
     },
     {
-      "name": { "it": "Borsone", "en": "" },
-      "description": { "it": "", "en": "" }
+      "name": { "it": "Borsone", "en": "Duffel Bag" },
+      "description": { "it": "Utile per trasportare oggetti preziosi come banconote contraffatte, gioielli e stupefacenti fino ai punti di sonsegna.", "en": "Useful for carrying valuables to a drop-off, like marked bills, jewelry, and narcotics." }
     },
     {
-      "name": { "it": "Cuffie", "en": "" },
-      "description": { "it": "", "en": "" }
+      "name": { "it": "Cuffie", "en": "Headphones" },
+      "description": { "it": "Permettono di ascoltare la radio, le playlist e i podcast mentre si è a piedi. In vendita nei negozi di elettronica.", "en": "Allows you to enjoy audio entertainment while on foot, including live radio, playlists, and podcasts. Available at electronics shops." }
     },
     {
-      "name": { "it": "Piede di Porco", "en": "" },
-      "description": { "it": "", "en": "" }
+      "name": { "it": "Piede di Porco", "en": "Pry Bar" },
+      "description": { "it": "Utile per aprire casse chiuse. Durante certi colpi può aiutare a prelevare della refurtiva extra.", "en": "Used for breaking into sealed crates. Can help you get a bigger take on certain robberies." }
     },
     {
-      "name": { "it": "Maschere", "en": "" },
-      "description": { "it": "", "en": "" }
+      "name": { "it": "Maschere", "en": "Masks" },
+      "description": { "it": "Utile per nascondere il proprio volto alla polizia. Ricorda di rimuoverle solo quando non ti vede nessuno.", "en": "Handy for hiding your face from the cops. Just remember to remvoe it when you're out of sight." }
     },
     {
-      "name": { "it": "Metal Detector", "en": "" },
-      "description": { "it": "", "en": "" }
+      "name": { "it": "Metal Detector", "en": "Metal Detector" },
+      "description": { "it": "Individua oggetti metallici nelle vicinanze e funziona anche sott'acqua. Uno strumento indispensabile per dare la caccia ai tesori per conto di Kenton.", "en": "Locates metallic objects at close range and functions underwated. An indispensable tool when hunting treasure for Kenton." }
     },
     {
-      "name": { "it": "Spadino", "en": "" },
-      "description": { "it": "", "en": "" }
+      "name": { "it": "Spadino", "en": "Slim Jim" },
+      "description": { "it": "Utile per scassinare con discrezione i veicoli senza attirare troppo l'attenzione. Più silenzioso della forza bruta, ma più lento.", "en": "Used to discreetly break into vehicles without attracting too much attention. Quieter than brute force, but slower too." }
     },
     {
-      "name": { "it": "Grimaldello a Percussione", "en": "" },
-      "description": { "it": "", "en": "" }
+      "name": { "it": "Grimaldello a Percussione", "en": "Snap Gun" },
+      "description": { "it": "Grimaldello meccanico che consente di aprire le porte chiuse a chiave in silenzio e senza far scattare l'allarme. Richiede un po' di pazienza, ma attira meno attenzione della forza bruta.", "en": "Mechanical lockpick used to get past locked doors quietly and without tripping alarms. Takes a little patience, but attracts less attention than brute force." }
     },
     {
-      "name": { "it": "Attrezzo da Taglio", "en": "" },
-      "description": { "it": "", "en": "" }
+      "name": { "it": "Attrezzo da Taglio", "en": "Cut-Off Tool" },
+      "description": { "it": "Piccolo dispositivo portatile utile per tagliare i lucchetti su container pesanti e su alcuni veicoli. Non silenzioso, ma efficace.", "en": "Miniature, hand-held devide used for cutting through locks on heavy-duty containers and certain vehicles. Not subtle, but effective." }
     },
     {
-      "name": { "it": "Clonatore di Chiavi", "en": "" },
-      "description": { "it": "", "en": "" }
+      "name": { "it": "Clonatore di Chiavi", "en": "Key Cloner" },
+      "description": { "it": "App illegale per smartphone che bypassa la sicurezza delle auto con sistema keyless, permettendo di rubare i veicoli più avanzati della Leonida.", "en": "Sketchy phone app used to bypass security on keyless cars, allowing you to steal the most advanced rides in Leonida." }
     },
     {
-      "name": { "it": "Inibitore delle Mazzette Civetta", "en": "" },
-      "description": { "it": "", "en": "" }
+      "name": { "it": "Inibitore delle Mazzette Civetta", "en": "Dye Pack Jammer" },
+      "description": { "it": "Disabilita automaticamente le mazzette civetta esplosive. Uno strumento essenziale se si vogliono rapinare banche o centri prestiti.", "en": "Automatically disables explosive dye packs. Essential equipment if you want to rob a bank or payday loans store." }
     }
   ]
 }
