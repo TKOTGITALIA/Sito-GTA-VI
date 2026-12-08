@@ -4,46 +4,46 @@
       "name": { "it": "Declasse Akane", "en": "Declasse Akane" },
       "category": "Auto",
       "subcategory": "Coupé",
-      "description": { "it": "Compatta e sportiva, ideale per gli spostamenti sulle affollate strade urbane del centro.", "en": "" },
-      "class": {"it":"Compatta","en":""},
-      "period":{"it":"Anni 2010, moderno","en":""},
-      "workshop":{"it":"Tuner","en":""}
+      "description": { "it": "Compatta e sportiva, ideale per gli spostamenti sulle affollate strade urbane del centro.", "en": "Compact and sporty, ideal for navigating crowded, inner-city streets." },
+      "class": {"it":"Compatta","en":"Compact"},
+      "period":{"it":"Anni 2010, moderno","en":"2010s modern"},
+      "workshop":{"it":"Tuner","en":"Tuner"}
     },
     {
       "name": { "it": "Übermacht Apoc", "en": "Übermacht Apoc" },
       "category": "Auto",
       "subcategory": "Coupé",
-      "description": { "it": "Coupé moderna di fascia alta, dal profilo elegante e aerodinamico. Agile e reattivo.", "en": "" },
-      "class": {"it":"Decappottabile","en":""},
-      "period":{"it":"Anni 2000, moderno","en":""},
-      "workshop":{"it":"Tuner","en":""}
+      "description": { "it": "Coupé moderna di fascia alta, dal profilo elegante e aerodinamico. Agile e reattivo.", "en": "High-end modern coupe with a sleek, aerodynamic profile. Agile and responsive." },
+      "class": {"it":"Decappottabile","en":"Convertible"},
+      "period":{"it":"Anni 2000, moderno","en":"2000s modern"},
+      "workshop":{"it":"Tuner","en":"Tuner"}
     },
     {
       "name": { "it": "Dundreary Arcturus '93", "en": "'93 Dundreary Arturus" },
       "category": "Auto",
       "subcategory": "Coupé",
-      "description": { "it": "Coupé degli anni '90, dal profilo elegante e dal passo più lungo rispetto a molte altre auto della sua categoria.", "en": "" },
-      "class": {"it":"Nessuna","en":""},
-      "period":{"it":"Anni '90, classico","en":""},
-      "workshop":{"it":"No","en":""}
+      "description": { "it": "Coupé degli anni '90, dal profilo elegante e dal passo più lungo rispetto a molte altre auto della sua categoria.", "en": "1990s coupe with a sleek profile and a longer wheelbase than many cars in its class." },
+      "class": {"it":"Nessuna","en":"None"},
+      "period":{"it":"Anni '90, classico","en":"1990s classic"},
+      "workshop":{"it":"No","en":"None"}
     },
     {
       "name": { "it": "Dinka Blista '85", "en": "'85 Dinka Blista" },
       "category": "Auto",
       "subcategory": "Coupé",
-      "description": { "it": "Piccola due volumi a tre porte, dal profilo basso. Agile e areodinamica.", "en": "" },
-      "class": {"it":"Compatta","en":""},
-      "period":{"it":"Anni '80, classico","en":""},
-      "workshop":{"it":"Tuner","en":""}
+      "description": { "it": "Piccola due volumi a tre porte, dal profilo basso. Agile e areodinamica.", "en": "Small, three-door hatchback. Nimble and aerodynamic, with a low profile." },
+      "class": {"it":"Compatta","en":"Compact"},
+      "period":{"it":"Anni '80, classico","en":"1980s classic"},
+      "workshop":{"it":"Tuner","en":"Tuner"}
     },
     {
       "name": { "it": "Übermacht Cypher", "en": "Übermacht Cypher" },
       "category": "Auto",
       "subcategory": "Coupé",
-      "description": { "it": "Coupé sportiva e reattiva, dallo stile moderno. Potrebbe essere dotata di misure di sicurezza moderne.", "en": "" },
-      "class": {"it":"Sportiva","en":""},
-      "period":{"it":"Anni 2020, contemporaneo","en":""},
-      "workshop":{"it":"Tuner","en":""}
+      "description": { "it": "Coupé sportiva e reattiva, dallo stile moderno. Potrebbe essere dotata di misure di sicurezza moderne.", "en": "Sporty, responsive coupe with modern styling. May have modern security features." },
+      "class": {"it":"Sportiva","en":"Sports"},
+      "period":{"it":"Anni 2020, contemporaneo","en":"2020s current"},
+      "workshop":{"it":"Tuner","en":"Tuner"}
     },
     {
       "name": { "it": "Obey 8F Drafter", "en": "Obey 8F Drafter" },
@@ -1429,7 +1429,7 @@
 
 
     {
-      "name": { "it": "Endurex Aerobike", "en": "Endurex Aerobike" },
+      "name": { "it": "Bicicletta Aero Endurex", "en": "Endurex Aerobike" },
       "category": "Motocicli, quad e bici",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1692,7 +1692,7 @@
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Clarion", "en": "Calder CB69" },
+      "name": { "it": "Clarion", "en": "Clarion" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
@@ -1783,7 +1783,7 @@
       "period":{"it":"","en":""}
     },
     {
-      "name": { "it": "Lure Prepator L35P", "en": "Lure Prepator L35P" },
+      "name": { "it": "Lure Predator L35P", "en": "Lure Predator L35P" },
       "category": "Imbarcazioni",
       "description": { "it": "", "en": "" },
       "class": {"it":"","en":""},
