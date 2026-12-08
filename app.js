@@ -289,10 +289,62 @@ function getGridDelta(key, cols = 3) {
     return 0;
 }
 
+function persistProgress() {
+    window.savedProgress = savedProgress;
+    persistProgress();
+    if (window.firebaseSync?.saveProgressToCloud) {
+        window.firebaseSync.saveProgressToCloud(savedProgress);
+    }
+}
+
+function syncGoogleAuthUI(user) {
+    const googleAuthBtn = document.getElementById('google-auth-btn');
+    const googleUserLabel = document.getElementById('google-user-label');
+    const isLoggedIn = Boolean(user);
+
+    if (googleAuthBtn) {
+        googleAuthBtn.dataset.loggedIn = isLoggedIn ? 'true' : 'false';
+        googleAuthBtn.textContent = isLoggedIn
+            ? (currentLang === 'it' ? 'Esci' : 'Sign out')
+            : (currentLang === 'it' ? 'Accedi con Google' : 'Sign in with Google');
+    }
+
+    if (googleUserLabel) {
+        googleUserLabel.textContent = isLoggedIn ? (user.displayName || user.email || '') : '';
+    }
+}
+
 function init() {
+    window.savedProgress = savedProgress;
     applyStaticTranslations(currentLang);
     renderMenuCards();
     updateCounter();
+
+    const googleAuthBtn = document.getElementById('google-auth-btn');
+    if (googleAuthBtn) {
+        syncGoogleAuthUI(null);
+        googleAuthBtn.addEventListener('click', async () => {
+            try {
+                if (googleAuthBtn.dataset.loggedIn === 'true') {
+                    await window.firebaseSync?.logoutFromGoogle();
+                } else {
+                    await window.firebaseSync?.loginWithGoogle();
+                }
+            } catch (err) {
+                console.error(err);
+            }
+        });
+    }
+
+    window.onFirebaseUserReady = (user) => {
+        savedProgress = window.savedProgress || savedProgress;
+        syncGoogleAuthUI(user);
+        renderMenuCards();
+        updateCounter();
+        if (!detailScreenEl.classList.contains('hidden') && currentCategory) {
+            loadCategory(currentCategory);
+        }
+    };
 
     if (prevBtnEl && nextBtnEl) {
         prevBtnEl.addEventListener('click', () => {
@@ -978,7 +1030,7 @@ function renderVehicleSubcategoryDetail(categoryId, allItems, subItems, config) 
         if (isVehicleLocked(item)) return;
         const itemId = getItemId(categoryId, item);
         savedProgress[categoryId][itemId] = !savedProgress[categoryId][itemId];
-        localStorage.setItem('gta6_progress', JSON.stringify(savedProgress));
+        persistProgress();
         selectVehicleAt(selectedIdx, false);
         updateCategoryStats(categoryId, subItems);
     }
@@ -1222,7 +1274,7 @@ function createItemsGrid(categoryId, displayItems, allCategoryItems) {
                 checkbox.checked = !checkbox.checked;
             }
             savedProgress[categoryId][itemId] = checkbox.checked;
-            localStorage.setItem('gta6_progress', JSON.stringify(savedProgress));
+            persistProgress();
 
             card.classList.toggle('completed', checkbox.checked);
             updateCategoryStats(categoryId, allCategoryItems);
@@ -1357,7 +1409,7 @@ function renderGearSection(categoryId, items) {
         const item = gearList[selectedIdx];
         const itemId = getItemId(categoryId, item);
         savedProgress[categoryId][itemId] = !savedProgress[categoryId][itemId];
-        localStorage.setItem('gta6_progress', JSON.stringify(savedProgress));
+        persistProgress();
         selectGearAt(selectedIdx);
         updateCategoryStats(categoryId, gearList);
     }

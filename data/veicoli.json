@@ -277,10 +277,10 @@
       "name": { "it": "Bravado Gauntlet Custom '69", "en": "'69 Bravado Gauntlet Custom" },
       "category": "Auto",
       "subcategory": "Veicoli Muscle",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Classica muscle car americana, dalla sagoma inconfondibile. A volte questi modelli sono dotati di misure di sicurezza moderne.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni '60, d'epoca","en":""},
+      "workshop":{"it":"Muscle","en":""}
     },
     {
       "name": { "it": "Albany Hermes", "en": "Albany Hermes" },
@@ -463,10 +463,10 @@
       "name": { "it": "Bravado Swamp Blaster", "en": "Bravado Swamp Blaster" },
       "category": "Auto",
       "subcategory": "Veicoli Fuoristrada",
-      "description": { "it": "", "en": "" },
-      "class": {"it":"","en":""},
-      "period":{"it":"","en":""},
-      "workshop":{"it":"","en":""}
+      "description": { "it": "Veicolo fuoristrada altamente specializzato. È stato progettato per il trasporto rapido di più passeggeri su terreni bagnati.", "en": "" },
+      "class": {"it":"Nessuna","en":""},
+      "period":{"it":"Anni 2000, moderno","en":""},
+      "workshop":{"it":"Nessuna","en":""}
     },
     {
       "name": { "it": "HVY Wastelander", "en": "HVY Wastelander" },

@@ -925,6 +925,26 @@ button:hover {
     background: rgba(15, 10, 24, 0.9);
 }
 
+.google-user-label {
+    font-size: 0.85rem;
+    opacity: 0.9;
+    white-space: nowrap;
+}
+
+.google-auth-btn {
+    padding: 6px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(255, 255, 255, 0.08);
+    color: inherit;
+    font-family: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.google-auth-btn:hover {
+    background: rgba(255, 255, 255, 0.18);
+}
+
 @media (max-width: 900px) {
     .detail-screen {
         padding: 20px;

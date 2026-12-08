@@ -9,6 +9,8 @@
 <body>
     <div id="menu-screen" class="menu-screen">
         <div class="menu-top-controls">
+            <span id="google-user-label" class="google-user-label"></span>
+            <button type="button" id="google-auth-btn" class="google-auth-btn">Accedi con Google</button>
             <select id="menu-lang-selector" data-i18n-title="langTitle" title="Language">
                 <option value="en" selected>English</option>
                 <option value="it">Italiano</option>
@@ -50,6 +52,7 @@
         </main>
     </div>
 
+    <script type="module" src="firebase-sync.js"></script>
     <script src="app.js"></script>
 </body>
 </html>
