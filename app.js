@@ -291,9 +291,16 @@ function getGridDelta(key, cols = 3) {
 
 function persistProgress() {
     window.savedProgress = savedProgress;
-    persistProgress();
+
+    try {
+        localStorage.setItem("gta6_saved_progress", JSON.stringify(savedProgress));
+    } catch (e) {
+        console.warn("Errore salvataggio localStorage:", e);
+    }
+
     if (window.firebaseSync?.saveProgressToCloud) {
-        window.firebaseSync.saveProgressToCloud(savedProgress);
+        Promise.resolve(window.firebaseSync.saveProgressToCloud(savedProgress))
+            .catch((err) => console.error("Errore salvataggio cloud:", err));
     }
 }
 
